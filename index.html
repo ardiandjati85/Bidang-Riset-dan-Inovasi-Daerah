@@ -1,0 +1,333 @@
+﻿<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Bidang Riset dan Inovasi Daerah Bapperida Kabupaten Buru - Mendorong penelitian dan inovasi untuk pembangunan daerah yang berkelanjutan.">
+  <title>Bidang Riset dan Inovasi Daerah - Bapperida Kabupaten Buru</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Navbar -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a class="brand" href="#beranda" aria-label="Beranda Bapperida Kabupaten Buru">
+        <img class="brand-logo" id="brandLogo" src="assets/logo-kabupaten-buru.png" alt="Lambang Kabupaten Buru" width="52" height="62" decoding="async">
+        <span class="brand-text">
+          <span class="brand-instansi" id="brandInstansi">BAPPERIDA KABUPATEN BURU</span>
+          <span class="brand-title" id="brandNama">Riset &amp; Inovasi Daerah</span>
+        </span>
+      </a>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Buka menu" aria-expanded="false" aria-controls="navMenu">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="nav-menu" id="navMenu" aria-label="Navigasi utama"></nav>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero" id="beranda">
+    <div class="hero-bg" aria-hidden="true">
+      <div class="hero-orb hero-orb-a"></div>
+      <div class="hero-orb hero-orb-b"></div>
+      <div class="hero-grid"></div>
+    </div>
+    <div class="container hero-inner">
+      <div class="hero-copy">
+        <p class="eyebrow">
+          <span class="eyebrow-line" aria-hidden="true"></span>
+          <span id="heroEyebrow"></span>
+        </p>
+        <h1 class="hero-title" id="heroTitle"></h1>
+        <p class="hero-lead" id="heroDeskripsi"></p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" id="heroBtnPrimary" href="#program"></a>
+          <a class="btn btn-ghost" id="heroBtnSecondary" href="#tentang">
+            <span id="heroBtnSecondaryText"></span>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true" style="vertical-align:-2px">
+              <path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </a>
+        </div>
+        <div class="hero-stats" id="heroStats"></div>
+      </div>
+
+      <div class="hero-visual" aria-hidden="true">
+        <div class="visual-card">
+          <div class="visual-card-top">
+            <span class="dot dot-red"></span>
+            <span class="dot dot-yellow"></span>
+            <span class="dot dot-green"></span>
+            <span class="visual-card-title" id="heroKartuJudul"></span>
+          </div>
+          <div class="visual-card-body">
+            <div class="mini-chart">
+              <div class="mini-chart-header">
+                <span class="mini-chart-label" id="heroKartuLabel"></span>
+                <span class="mini-badge" id="heroKartuBadge"></span>
+              </div>
+              <div class="bars" id="heroBars"></div>
+            </div>
+            <div class="mini-list" id="heroKartuPoin"></div>
+          </div>
+        </div>
+        <div class="floating-note floating-note-a">
+          <span class="floating-note-icon">💡</span>
+          <span id="heroCatatan"></span>
+        </div>
+      </div>
+    </div>
+    <a class="scroll-hint" href="#tentang" aria-label="Gulir ke bawah">
+      <span id="heroScrollText">Gulir</span>
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 5v14M6 13l6 6 6-6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+    </a>
+  </section>
+  <!-- Tentang -->
+  <section class="section section-about" id="tentang">
+    <div class="container about-layout">
+      <div class="about-visual">
+        <div class="about-photo">
+          <div class="about-photo-inner">
+            <div class="about-illustration" aria-hidden="true">
+              <svg viewBox="0 0 480 420" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Ilustrasi riset dan inovasi">
+                <defs>
+                  <linearGradient id="ag1" x1="0%" y1="0%" x2="100%" y2="100%">
+                    <stop offset="0%" style="stop-color:#dff1ec;stop-opacity:1" />
+                    <stop offset="100%" style="stop-color:#eaf2fb;stop-opacity:1" />
+                  </linearGradient>
+                  <linearGradient id="ag2" x1="0%" y1="0%" x2="0%" y2="100%">
+                    <stop offset="0%" style="stop-color:#2aa88e;stop-opacity:1" />
+                    <stop offset="100%" style="stop-color:#1a8f7a;stop-opacity:1" />
+                  </linearGradient>
+                </defs>
+                <rect width="480" height="420" rx="0" fill="url(#ag1)"/>
+                <circle cx="390" cy="70" r="90" fill="#1a8f7a" fill-opacity="0.06"/>
+                <circle cx="70" cy="340" r="110" fill="#2f6fd6" fill-opacity="0.05"/>
+                <g fill="#1a8f7a" fill-opacity="0.12">
+                  <circle cx="40" cy="60" r="2"/><circle cx="60" cy="60" r="2"/><circle cx="80" cy="60" r="2"/><circle cx="100" cy="60" r="2"/>
+                  <circle cx="40" cy="80" r="2"/><circle cx="60" cy="80" r="2"/><circle cx="80" cy="80" r="2"/><circle cx="100" cy="80" r="2"/>
+                  <circle cx="40" cy="100" r="2"/><circle cx="60" cy="100" r="2"/><circle cx="80" cy="100" r="2"/><circle cx="100" cy="100" r="2"/>
+                </g>
+                <g stroke="#a9cfc6" stroke-width="1.5" stroke-dasharray="5 5">
+                  <line x1="150" y1="200" x2="240" y2="150"/>
+                  <line x1="240" y1="150" x2="340" y2="190"/>
+                  <line x1="240" y1="150" x2="240" y2="270"/>
+                  <line x1="150" y1="200" x2="200" y2="300"/>
+                  <line x1="340" y1="190" x2="300" y2="300"/>
+                </g>
+                <g transform="translate(170, 100)">
+                  <rect x="0" y="0" width="140" height="170" rx="12" fill="#ffffff" stroke="#dbe7e4" stroke-width="1.5"/>
+                  <rect x="20" y="24" width="60" height="6" rx="3" fill="#1a8f7a" fill-opacity="0.25"/>
+                  <rect x="20" y="40" width="100" height="4" rx="2" fill="#d7e3ea"/>
+                  <rect x="20" y="52" width="100" height="4" rx="2" fill="#d7e3ea"/>
+                  <rect x="20" y="64" width="70" height="4" rx="2" fill="#d7e3ea"/>
+                  <rect x="20" y="90" width="18" height="50" rx="4" fill="#d5ebe6"/>
+                  <rect x="44" y="75" width="18" height="65" rx="4" fill="#b9ddd4"/>
+                  <rect x="68" y="58" width="18" height="82" rx="4" fill="url(#ag2)"/>
+                  <rect x="92" y="68" width="18" height="72" rx="4" fill="#8fcfc0"/>
+                </g>
+                <g transform="translate(110, 170)">
+                  <circle cx="30" cy="30" r="36" fill="#ffffff" stroke="#dbe7e4" stroke-width="1.5"/>
+                  <circle cx="30" cy="24" r="9" fill="#cfe5fb"/>
+                  <path d="M14 48c0-8.8 7.2-14 16-14s16 5.2 16 14" fill="#cfe5fb"/>
+                </g>
+                <g transform="translate(300, 160)">
+                  <circle cx="35" cy="35" r="38" fill="#ffffff" stroke="#dbe7e4" stroke-width="1.5"/>
+                  <path d="M35 18c-8 0-14 6.2-14 14 0 5.2 2.8 9.2 7 11.6V48h14v-4.4c4.2-2.4 7-6.4 7-11.6 0-7.8-6-14-14-14z" fill="#fbecc8" stroke="#e6a23c" stroke-width="1.5"/>
+                  <rect x="28" y="48" width="14" height="4" rx="2" fill="#e6a23c"/>
+                  <line x1="35" y1="10" x2="35" y2="6" stroke="#e6a23c" stroke-width="1.5" stroke-linecap="round"/>
+                  <line x1="48" y1="15" x2="51" y2="12" stroke="#e6a23c" stroke-width="1.5" stroke-linecap="round"/>
+                  <line x1="22" y1="15" x2="19" y2="12" stroke="#e6a23c" stroke-width="1.5" stroke-linecap="round"/>
+                </g>
+                <g transform="translate(200, 280)">
+                  <circle cx="35" cy="35" r="36" fill="#ffffff" stroke="#dbe7e4" stroke-width="1.5"/>
+                  <circle cx="35" cy="35" r="16" fill="none" stroke="#1a8f7a" stroke-width="1.5"/>
+                  <circle cx="35" cy="35" r="9" fill="none" stroke="#1a8f7a" stroke-width="1.5" opacity="0.6"/>
+                  <circle cx="35" cy="35" r="3" fill="#1a8f7a"/>
+                  <path d="M35 19v-4M51 35h4M35 51v4M19 35h-4" stroke="#1a8f7a" stroke-width="1.5" stroke-linecap="round"/>
+                </g>
+                <g transform="translate(320, 290)">
+                  <rect x="0" y="0" width="110" height="44" rx="10" fill="#ffffff" stroke="#dbe7e4" stroke-width="1.2"/>
+                  <circle cx="22" cy="22" r="12" fill="#e9f6f3"/>
+                  <path d="M18 22l3 3 6-7" stroke="#1a8f7a" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                  <text x="42" y="20" font-family="Plus Jakarta Sans, sans-serif" font-size="9" font-weight="700" fill="#5a6a7f">TERVERIFIKASI</text>
+                  <text x="42" y="32" font-family="Plus Jakarta Sans, sans-serif" font-size="8" fill="#7b8a9a">Berbasis data</text>
+                </g>
+                <g fill="#1a8f7a">
+                  <path d="M420 150l4 10 10 4-10 4-4 10-4-10-10-4 10-4z" fill-opacity="0.25"/>
+                  <path d="M90 270l3 7 7 3-7 3-3 7-3-7-7-3 7-3z" fill-opacity="0.2"/>
+                </g>
+              </svg>
+            </div>
+          </div>
+        </div>
+        <div class="about-badge">
+          <span class="about-badge-num" id="tentangBadgeAngka"></span>
+          <span class="about-badge-text" id="tentangBadgeTeks"></span>
+        </div>
+      </div>
+
+      <div class="about-content">
+        <p class="eyebrow">
+          <span class="eyebrow-line" aria-hidden="true"></span>
+          <span id="tentangEyebrow"></span>
+        </p>
+        <h2 class="section-title" id="tentangJudul"></h2>
+        <p class="about-lead" id="tentangParagraf1"></p>
+        <p class="about-text" id="tentangParagraf2"></p>
+        <div class="about-points" id="tentangPoin"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Fokus Riset -->
+  <section class="section section-fokus" id="fokus">
+    <div class="container">
+      <div class="section-heading section-heading-center">
+        <p class="eyebrow eyebrow-center">
+          <span class="eyebrow-line" aria-hidden="true"></span>
+          <span id="fokusEyebrow"></span>
+          <span class="eyebrow-line" aria-hidden="true"></span>
+        </p>
+        <h2 class="section-title" id="fokusJudul"></h2>
+        <p class="section-lead" id="fokusDeskripsi"></p>
+      </div>
+      <div class="fokus-grid" id="fokusGrid"></div>
+    </div>
+  </section>
+
+  <!-- Program -->
+  <section class="section section-program" id="program">
+    <div class="container">
+      <div class="program-head">
+        <div class="section-heading">
+          <p class="eyebrow">
+            <span class="eyebrow-line" aria-hidden="true"></span>
+            <span id="programEyebrow"></span>
+          </p>
+          <h2 class="section-title" id="programJudul"></h2>
+          <p class="section-lead" id="programDeskripsi"></p>
+        </div>
+      </div>
+      <div class="program-list" id="programList"></div>
+    </div>
+  </section>
+
+  <!-- Quote band -->
+  <section class="quote-band">
+    <div class="container quote-band-inner">
+      <div class="quote-icon" aria-hidden="true">
+        <svg width="28" height="28" viewBox="0 0 24 24" fill="none"><path d="M12 2L13.8 8.2L20 10L13.8 11.8L12 18L10.2 11.8L4 10L10.2 8.2L12 2Z" fill="currentColor"/></svg>
+      </div>
+      <p class="quote-text" id="kutipanTeks"></p>
+      <p class="quote-by" id="kutipanSumber"></p>
+    </div>
+  </section>
+
+  <!-- Kontak -->
+  <section class="section section-kontak" id="kontak">
+    <div class="container kontak-layout">
+      <div class="kontak-info">
+        <p class="eyebrow">
+          <span class="eyebrow-line" aria-hidden="true"></span>
+          <span id="kontakEyebrow"></span>
+        </p>
+        <h2 class="section-title" id="kontakJudul"></h2>
+        <p class="section-lead" id="kontakDeskripsi"></p>
+
+        <div class="kontak-list">
+          <div class="kontak-item">
+            <span class="kontak-item-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M12 21s-7-6.2-7-11a7 7 0 1114 0c0 4.8-7 11-7 11z" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="10" r="2.8" stroke="currentColor" stroke-width="1.6"/></svg>
+            </span>
+            <div>
+              <p class="kontak-item-label" id="kontakAlamatLabel"></p>
+              <p class="kontak-item-value"><span id="kontakAlamat"></span><br><span class="muted" id="kontakAlamatDetail"></span></p>
+            </div>
+          </div>
+          <div class="kontak-item">
+            <span class="kontak-item-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M4 6h16v12H4V6z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M22 7l-9.4 6.5a1 1 0 01-1.2 0L2 7" stroke="currentColor" stroke-width="1.6"/></svg>
+            </span>
+            <div>
+              <p class="kontak-item-label" id="kontakEmailLabel"></p>
+              <p class="kontak-item-value"><a class="kontak-link" id="kontakEmail" href="#"></a></p>
+            </div>
+          </div>
+          <div class="kontak-item">
+            <span class="kontak-item-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M22 16.9v3a2 2 0 01-2.18 2 19.8 19.8 0 01-8.63-3.07A19.5 19.5 0 013.17 10.8 19.8 19.8 0 01.11 2.14 2 2 0 012.1.02h3a2 2 0 012 1.72c.13 1 .37 1.98.72 2.92a2 2 0 01-.45 2.11L6.1 8.04a16 16 0 006.86 6.86l1.27-1.27a2 2 0 012.11-.45c.94.35 1.92.59 2.92.72a2 2 0 011.74 2z" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </span>
+            <div>
+              <p class="kontak-item-label" id="kontakTeleponLabel"></p>
+              <p class="kontak-item-value" id="kontakTelepon"></p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="kontak-card">
+        <form class="kontak-form" id="kontakForm" novalidate>
+          <div class="form-group">
+            <label class="form-label" for="nama" id="formNamaLabel">Nama</label>
+            <input class="form-input" type="text" id="nama" name="nama" placeholder="Nama lengkap Anda" autocomplete="name" required>
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="email" id="formEmailLabel">Email</label>
+            <input class="form-input" type="email" id="email" name="email" placeholder="nama@email.com" autocomplete="email" required>
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="pesan" id="formPesanLabel">Pesan</label>
+            <textarea class="form-input form-textarea" id="pesan" name="pesan" rows="5" placeholder="Tulis pesan atau usulan Anda..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-full" id="formTombol">Kirim Pesan</button>
+          <p class="form-note" id="formNote" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <div class="footer-brand-mark" aria-hidden="true">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M12 2L13.8 8.2L20 10L13.8 11.8L12 18L10.2 11.8L4 10L10.2 8.2L12 2Z" fill="currentColor"/>
+            <path d="M19 15L19.9 18.1L23 19L19.9 19.9L19 23L18.1 19.9L15 19L18.1 18.1L19 15Z" fill="currentColor" opacity="0.7"/>
+          </svg>
+        </div>
+        <div>
+          <p class="footer-name" id="footerNama"></p>
+          <p class="footer-tagline" id="footerTagline"></p>
+        </div>
+      </div>
+      <div class="footer-meta">
+        <p class="footer-copy">&copy; <span id="year"></span> <span id="footerCopyright"></span></p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="data/site.js"></script>
+  <script src="script.js"></script>
+  <script src="https://identity.netlify.com/v1/netlify-identity-widget.js"></script>
+  <script>
+    if (window.netlifyIdentity) {
+      window.netlifyIdentity.on("init", function(user) {
+        if (!user) {
+          window.netlifyIdentity.on("login", function() {
+            document.location.href = "/admin/";
+          });
+        }
+      });
+    }
+  </script>
+</body>
+</html>
+
+
