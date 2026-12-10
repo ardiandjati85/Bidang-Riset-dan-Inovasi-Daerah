@@ -9,6 +9,28 @@
     "logo": "/assets/uploads/lambang_kabupaten_buru.png",
     "logoAlt": "PEMERINTAH KABUPATEN BURU"
   },
+  "navigasi": [
+    {
+      "label": "BERANDA",
+      "href": "https://risda-bapperida.netlify.app/"
+    },
+    {
+      "label": "TENTANG",
+      "href": "https://risda-bapperida.netlify.app/#tentang"
+    },
+    {
+      "label": "PROGRAM",
+      "href": "https://risda-bapperida.netlify.app/#program"
+    },
+    {
+      "label": "FOKUS",
+      "href": "https://risda-bapperida.netlify.app/#fokus"
+    },
+    {
+      "label": "HUBUNGI KAMI",
+      "href": "https://risda-bapperida.netlify.app/#hubungi"
+    }
+  ],
   "hero": {
     "kartuPoin": [],
     "tombolKeduaLink": "https://risda-bapperida.netlify.app/#tentang",
