@@ -13,14 +13,14 @@
     "kartuPoin": [],
     "tombolKeduaLink": "https://risda-bapperida.netlify.app/#tentang",
     "tombolUtamaLink": "https://risda-bapperida.netlify.app/#program",
-    "judulBaris1": "BIDANG RISET DAN INOVASI DAERAH",
+    "judulBaris1": " Mendorong Riset,",
     "judulBaris2": " ",
-    "kartuBadge": "Inovasi untuk Masyarakat",
+    "kartuBadge": "",
     "tombolKedua": "Tentang Kami",
     "tombolUtama": "Lihat Program",
-    "eyebrow": " ",
-    "catatanMengambang": " ",
-    "judulHighlight1": "Mendorong Riset, Mewujudkan Inovasi Daerah",
+    "eyebrow": "BIDANG RISET DAN INOVASI DAERAH",
+    "catatanMengambang": " Innovative Government Award BSKDN",
+    "judulHighlight1": "Mewujudkan Inovasi Daerah",
     "judulHighlight2": " ",
     "kartuJudul": "SKOR INDEKS INOVASI DAERAH",
     "deskripsi": "Kami berkomitmen mengembangkan penelitian terapan dan inovasi yang berdampak nyata bagi kemajuan pelayanan publik dan kesejahteraan masyarakat daerah.",
@@ -31,36 +31,38 @@
       {
         "aktif": false,
         "tahun": "2022",
-        "tinggi": "31,52"
+        "tinggi": "31,52%"
       },
       {
         "aktif": false,
         "tahun": "2023",
-        "tinggi": "34,54"
+        "tinggi": "34,54%"
       },
       {
         "aktif": false,
         "tahun": "2024",
-        "tinggi": "36,73"
+        "tinggi": "36,73%"
       },
       {
         "aktif": false,
         "tahun": "2025",
-        "tinggi": "11,90"
+        "tinggi": "11,90%"
       },
       {
         "aktif": false,
         "tahun": "2026",
-        "tinggi": "34,83"
+        "tinggi": "34,83%"
       }
     ],
     "stats": [
-      {}
+      {
+        "angka": ""
+      }
     ]
   },
   "tentang": {
     "eyebrow": "Tentang Bidang",
-    "judul": "Riset yang terarah,\ninnovasi yang berdampak",
+    "judul": "Riset yang terarah,\ninovasi yang berdampak",
     "paragraf1": "Bidang Riset dan Inovasi Daerah berperan sebagai penggerak penelitian dan pengembangan untuk mendukung pengambilan kebijakan berbasis bukti serta lahirnya inovasi pelayanan publik.",
     "paragraf2": "Kami menjembatani kebutuhan daerah dengan solusi berbasis ilmu pengetahuan, teknologi, dan kolaborasi lintas sektor agar pembangunan daerah berjalan lebih efektif, inklusif, dan berkelanjutan.",
     "badgeAngka": "Berbasis Data & Bukti",
