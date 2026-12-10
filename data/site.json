@@ -85,9 +85,9 @@
       },
       {
         "tahun": "2025",
-        "tinggi": "86%",
-        "nilai": "86",
-        "aktif": true
+        "tinggi": "11.90",
+        "nilai": "11,90",
+        "aktif": false
       },
       {
         "aktif": false,
@@ -309,6 +309,11 @@
                 "file": ""
               }
             ]
+          },
+          {
+            "namaInovasi": "Inovasi RODA PEMDA (Realokasi, Optimalisasi, dan Distribusi Aset Kendaraan Pemda)",
+            "opd": "Badan Pengelola Keuangan dan Aset Daerah",
+            "tahun": "2025"
           }
         ]
       },
