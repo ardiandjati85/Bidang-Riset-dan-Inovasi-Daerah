@@ -145,10 +145,12 @@
       const h = esc(b.tinggi || '40%');
       const nilai = esc(b.nilai ?? b.tahun ?? '');
       const tahun = esc(b.tahun || '');
-      return `
+                return `
         <div class="bar-wrap">
-          <div class="bar${active}" style="--h:${h}">
-            <span class="bar-value">${nilai}</span>
+          <div class="bar-col">
+            <div class="bar${active}" style="--h:${h}">
+              <span class="bar-value">${nilai}</span>
+            </div>
             <span class="bar-year">${tahun}</span>
           </div>
         </div>`;
@@ -266,10 +268,15 @@
                 <span class="program-tag${tagColorClass(item.warnaTag)}">Inovasi OPD</span>
               </div>
               ${inv.ringkasan ? `<p class="inovasi-ringkasan">${esc(inv.ringkasan)}</p>` : ''}
-              <div class="indikator-wrap">
-                <p class="indikator-heading">Indikator & Dokumen Pendukung</p>
-                <ul class="indikator-list">${indikatorHTML || '<li class="indikator-item indikator-item-empty">Belum ada indikator.</li>'}</ul>
-              </div>
+              <details class="indikator-details">
+                <summary class="indikator-summary">
+                  <span>Indikator &amp; Dokumen Pendukung</span>
+                  <svg class="indikator-summary-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 9l6 6 6-6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </summary>
+                <div class="indikator-wrap">
+                  <ul class="indikator-list">${indikatorHTML || '<li class="indikator-item indikator-item-empty">Belum ada indikator.</li>'}</ul>
+                </div>
+              </details>
             </div>`;
         }).join('');
         detailHTML = `
