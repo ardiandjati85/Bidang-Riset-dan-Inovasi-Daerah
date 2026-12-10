@@ -1,4 +1,4 @@
-﻿/**
+/**
  * Bidang Riset dan Inovasi Daerah - Bapperida Kabupaten Buru
  * Renders site content from data/site.js (or data/site.json) and handles interactions.
  */

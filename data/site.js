@@ -1,4 +1,4 @@
-﻿window.SITE_DATA = {
+window.SITE_DATA = {
     "site":  {
                  "title":  "Bidang Riset dan Inovasi Daerah - Bapperida Kabupaten Buru",
                  "description":  "Bidang Riset dan Inovasi Daerah Bapperida Kabupaten Buru - Mendorong penelitian dan inovasi untuk pembangunan daerah yang berkelanjutan."
