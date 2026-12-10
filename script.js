@@ -148,8 +148,10 @@
                 return `
         <div class="bar-wrap">
           <div class="bar-col">
-            <div class="bar${active}" style="--h:${h}">
-              <span class="bar-value">${nilai}</span>
+            <div class="bar-area">
+              <div class="bar${active}" style="--h:${h}">
+                <span class="bar-value">${nilai}</span>
+              </div>
             </div>
             <span class="bar-year">${tahun}</span>
           </div>
