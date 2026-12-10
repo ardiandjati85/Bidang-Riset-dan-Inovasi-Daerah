@@ -168,22 +168,22 @@
     "deskripsi": "Kami mengarahkan riset dan inovasi pada area strategis yang memberi manfaat langsung bagi daerah.",
     "items": [
       {
-        "ikon": "teal",
+        "ikon": "amber",
         "judul": "Tata Kelola & Kebijakan",
         "deskripsi": "Riset kebijakan publik untuk mendukung tata kelola pemerintahan daerah yang efektif dan berbasis bukti."
       },
       {
-        "ikon": "blue",
+        "ikon": "green",
         "judul": "Digitalisasi Pelayanan",
         "deskripsi": "Pengembangan inovasi digital untuk meningkatkan kualitas, kecepatan, dan transparansi layanan publik."
       },
       {
-        "ikon": "green",
+        "ikon": "blue",
         "judul": "Lingkungan & Keberlanjutan",
         "deskripsi": "Riset lingkungan hidup dan pembangunan berkelanjutan untuk menjaga kualitas hidup generasi mendatang."
       },
       {
-        "ikon": "amber",
+        "ikon": "teal",
         "judul": "Ekonomi & Potensi Lokal",
         "deskripsi": "Penguatan inovasi daerah berbasis potensi lokal untuk mendorong pertumbuhan ekonomi yang inklusif."
       }
@@ -197,7 +197,7 @@
       {
         "nomor": "01",
         "tag": "Riset",
-        "warnaTag": "teal",
+        "warnaTag": "amber",
         "judul": "Kajian & Riset Terapan",
         "deskripsi": "Melaksanakan penelitian terapan sesuai kebutuhan daerah sebagai dasar perumusan kebijakan dan program pembangunan.",
         "tipe": "dokumen",
@@ -213,7 +213,7 @@
       {
         "nomor": "02",
         "tag": "Inovasi",
-        "warnaTag": "blue",
+        "warnaTag": "teal",
         "judul": "Inkubasi Inovasi Daerah",
         "deskripsi": "Memfasilitasi pengembangan, uji coba, dan replikasi inovasi yang memberikan nilai tambah bagi pelayanan publik.",
         "tipe": "inovasi-opd",
@@ -315,7 +315,7 @@
       {
         "nomor": "03",
         "tag": "Kolaborasi",
-        "warnaTag": "amber",
+        "warnaTag": "teal",
         "judul": "Kolaborasi Pentahelix",
         "deskripsi": "Membangun kemitraan dengan akademisi, pelaku usaha, komunitas, dan media untuk memperkuat ekosistem inovasi.",
         "tipe": "dokumen",
