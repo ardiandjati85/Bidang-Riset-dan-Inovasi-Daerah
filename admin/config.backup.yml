@@ -1,0 +1,181 @@
+﻿backend:
+  name: git-gateway
+  branch: main
+
+# Publikasi media (gambar) lewat admin
+media_folder: "assets/uploads"
+public_folder: "/assets/uploads"
+
+locale: "id"
+
+# Untuk pemakaian lokal (opsional): jalankan "npx decap-server" lalu uncomment baris ini
+# local_backend: true
+
+site_url: ""
+logo_url: "/assets/logo-kabupaten-buru.png"
+
+collections:
+  - name: "konten"
+    label: "Konten Website"
+    files:
+      - name: "site"
+        label: "Semua Isi Website"
+        file: "data/site.json"
+        format: "json"
+        fields:
+          - label: "Pengaturan Situs"
+            name: "site"
+            widget: "object"
+            fields:
+              - { label: "Judul Halaman (Tab Browser)", name: "title", widget: "string" }
+              - { label: "Deskripsi Singkat (SEO)", name: "description", widget: "text" }
+
+          - label: "Brand / Header"
+            name: "brand"
+            widget: "object"
+            fields:
+              - { label: "Nama Instansi (atas)", name: "instansi", widget: "string" }
+              - { label: "Nama Bidang (bawah)", name: "nama", widget: "string" }
+              - { label: "Logo (path/URL)", name: "logo", widget: "image" }
+              - { label: "Teks Alt Logo", name: "logoAlt", widget: "string" }
+
+          - label: "Navigasi Menu"
+            name: "navigasi"
+            widget: "list"
+            summary: "{{fields.label}} → {{fields.href}}"
+            fields:
+              - { label: "Label", name: "label", widget: "string" }
+              - { label: "Link (href)", name: "href", widget: "string" }
+
+          - label: "Beranda (Hero)"
+            name: "hero"
+            widget: "object"
+            fields:
+              - { label: "Eyebrow / Label Kecil", name: "eyebrow", widget: "string" }
+              - { label: "Judul Baris 1 (sebelum highlight)", name: "judulBaris1", widget: "string" }
+              - { label: "Judul Highlight 1", name: "judulHighlight1", widget: "string" }
+              - { label: "Judul Baris 2 (sebelum highlight)", name: "judulBaris2", widget: "string" }
+              - { label: "Judul Highlight 2", name: "judulHighlight2", widget: "string" }
+              - { label: "Judul Akhir (setelah highlight 2)", name: "judulAkhir", widget: "string" }
+              - { label: "Deskripsi", name: "deskripsi", widget: "text" }
+              - { label: "Tombol Utama - Teks", name: "tombolUtama", widget: "string" }
+              - { label: "Tombol Utama - Link", name: "tombolUtamaLink", widget: "string" }
+              - { label: "Tombol Kedua - Teks", name: "tombolKedua", widget: "string" }
+              - { label: "Tombol Kedua - Link", name: "tombolKeduaLink", widget: "string" }
+              - label: "Statistik"
+                name: "stats"
+                widget: "list"
+                summary: "{{fields.angka}} - {{fields.label}}"
+                fields:
+                  - { label: "Angka", name: "angka", widget: "number", value_type: "int", min: 0 }
+                  - { label: "Label", name: "label", widget: "string" }
+              - { label: "Judul Kartu Visual", name: "kartuJudul", widget: "string" }
+              - { label: "Label Chart", name: "kartuLabel", widget: "string" }
+              - { label: "Badge Chart", name: "kartuBadge", widget: "string" }
+              - label: "Bar Chart"
+                name: "kartuBars"
+                widget: "list"
+                summary: "{{fields.tahun}}: {{fields.tinggi}}"
+                fields:
+                  - { label: "Tahun / Label", name: "tahun", widget: "string" }
+                  - { label: "Tinggi (mis. 86%)", name: "tinggi", widget: "string" }
+                  - { label: "Aktif (highlight)", name: "aktif", widget: "boolean", required: false, default: false }
+              - label: "Poin Kartu Visual"
+                name: "kartuPoin"
+                widget: "list"
+                summary: "{{fields.judul}}"
+                fields:
+                  - { label: "Judul", name: "judul", widget: "string" }
+                  - { label: "Subteks", name: "sub", widget: "string" }
+              - { label: "Catatan Mengambang", name: "catatanMengambang", widget: "string" }
+              - { label: "Teks Scroll", name: "scrollText", widget: "string" }
+
+          - label: "Tentang"
+            name: "tentang"
+            widget: "object"
+            fields:
+              - { label: "Eyebrow", name: "eyebrow", widget: "string" }
+              - { label: "Judul (pakai enter untuk baris baru)", name: "judul", widget: "text" }
+              - { label: "Paragraf 1", name: "paragraf1", widget: "text" }
+              - { label: "Paragraf 2", name: "paragraf2", widget: "text" }
+              - { label: "Badge Angka/Teks Utama", name: "badgeAngka", widget: "string" }
+              - { label: "Badge Teks Keterangan", name: "badgeTeks", widget: "text" }
+              - label: "Poin-poin"
+                name: "poin"
+                widget: "list"
+                summary: "{{fields.judul}}"
+                fields:
+                  - { label: "Judul", name: "judul", widget: "string" }
+                  - { label: "Deskripsi", name: "deskripsi", widget: "text" }
+
+          - label: "Fokus Riset"
+            name: "fokus"
+            widget: "object"
+            fields:
+              - { label: "Eyebrow", name: "eyebrow", widget: "string" }
+              - { label: "Judul", name: "judul", widget: "string" }
+              - { label: "Deskripsi", name: "deskripsi", widget: "text" }
+              - label: "Daftar Fokus"
+                name: "items"
+                widget: "list"
+                summary: "{{fields.judul}}"
+                fields:
+                  - { label: "Warna Ikon", name: "ikon", widget: "select", options: ["teal", "blue", "green", "amber"], default: "teal" }
+                  - { label: "Judul", name: "judul", widget: "string" }
+                  - { label: "Deskripsi", name: "deskripsi", widget: "text" }
+
+          - label: "Program Unggulan"
+            name: "program"
+            widget: "object"
+            fields:
+              - { label: "Eyebrow", name: "eyebrow", widget: "string" }
+              - { label: "Judul (pakai enter untuk baris baru)", name: "judul", widget: "text" }
+              - { label: "Deskripsi", name: "deskripsi", widget: "text" }
+              - label: "Daftar Program"
+                name: "items"
+                widget: "list"
+                summary: "{{fields.nomor}} - {{fields.judul}}"
+                fields:
+                  - { label: "Nomor", name: "nomor", widget: "string" }
+                  - { label: "Tag", name: "tag", widget: "string" }
+                  - { label: "Warna Tag", name: "warnaTag", widget: "select", options: ["teal", "blue", "amber"], default: "teal" }
+                  - { label: "Judul", name: "judul", widget: "string" }
+                  - { label: "Deskripsi", name: "deskripsi", widget: "text" }
+
+          - label: "Kutipan"
+            name: "kutipan"
+            widget: "object"
+            fields:
+              - { label: "Teks Kutipan", name: "teks", widget: "text" }
+              - { label: "Sumber", name: "sumber", widget: "string" }
+
+          - label: "Kontak"
+            name: "kontak"
+            widget: "object"
+            fields:
+              - { label: "Eyebrow", name: "eyebrow", widget: "string" }
+              - { label: "Judul (pakai enter untuk baris baru)", name: "judul", widget: "text" }
+              - { label: "Deskripsi", name: "deskripsi", widget: "text" }
+              - { label: "Label Alamat", name: "alamatLabel", widget: "string" }
+              - { label: "Alamat (baris 1)", name: "alamat", widget: "string" }
+              - { label: "Alamat (detail/baris 2)", name: "alamatDetail", widget: "string" }
+              - { label: "Label Email", name: "emailLabel", widget: "string" }
+              - { label: "Email Tujuan", name: "email", widget: "string" }
+              - { label: "Label Telepon", name: "teleponLabel", widget: "string" }
+              - { label: "Nomor Telepon", name: "telepon", widget: "string" }
+              - { label: "Label Field Nama", name: "formNamaLabel", widget: "string" }
+              - { label: "Placeholder Nama", name: "formNamaPlaceholder", widget: "string" }
+              - { label: "Label Field Email", name: "formEmailLabel", widget: "string" }
+              - { label: "Placeholder Email", name: "formEmailPlaceholder", widget: "string" }
+              - { label: "Label Field Pesan", name: "formPesanLabel", widget: "string" }
+              - { label: "Placeholder Pesan", name: "formPesanPlaceholder", widget: "string" }
+              - { label: "Teks Tombol Kirim", name: "formTombol", widget: "string" }
+
+          - label: "Footer"
+            name: "footer"
+            widget: "object"
+            fields:
+              - { label: "Nama", name: "nama", widget: "string" }
+              - { label: "Tagline", name: "tagline", widget: "string" }
+              - { label: "Teks Copyright", name: "copyright", widget: "string" }
+

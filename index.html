@@ -87,6 +87,7 @@
       <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 5v14M6 13l6 6 6-6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
     </a>
   </section>
+
   <!-- Tentang -->
   <section class="section section-about" id="tentang">
     <div class="container about-layout">
@@ -183,6 +184,17 @@
         <div class="about-points" id="tentangPoin"></div>
       </div>
     </div>
+
+    <div class="container personil-block">
+      <div class="personil-head">
+        <p class="eyebrow">
+          <span class="eyebrow-line" aria-hidden="true"></span>
+          <span>Personil</span>
+        </p>
+        <h3 class="personil-title" id="personilJudul">Personil Bidang Riset dan Inovasi Daerah</h3>
+      </div>
+      <div class="personil-grid" id="personilGrid"></div>
+    </div>
   </section>
 
   <!-- Fokus Riset -->
@@ -218,6 +230,146 @@
     </div>
   </section>
 
+  <!-- Hidden static form for Netlify Forms detection -->
+  <form name="lomba-inovasi" netlify netlify-honeypot="bot-field" enctype="multipart/form-data" hidden aria-hidden="true">
+    <input type="text" name="nama_pic" />
+    <input type="text" name="nama_opd" />
+    <input type="email" name="email_pic" />
+    <input type="text" name="no_hp" />
+    <input type="text" name="nama_inovasi" />
+    <textarea name="deskripsi_inovasi"></textarea>
+    <input type="file" name="indikator_a" />
+    <input type="file" name="indikator_b" />
+    <input type="file" name="indikator_c" />
+    <input type="file" name="indikator_d" />
+    <input type="file" name="indikator_e" />
+    <input type="file" name="indikator_f" />
+    <input type="file" name="indikator_g" />
+    <input type="file" name="indikator_h" />
+    <input type="file" name="indikator_i" />
+    <input type="file" name="indikator_j" />
+    <input type="file" name="indikator_k" />
+    <input type="file" name="indikator_l" />
+    <input type="file" name="indikator_m" />
+    <input type="file" name="indikator_n" />
+    <input type="file" name="indikator_o" />
+    <input type="file" name="indikator_p" />
+    <input type="file" name="indikator_q" />
+    <input type="file" name="indikator_r" />
+    <input type="file" name="indikator_s" />
+    <input type="file" name="indikator_t" />
+    <input type="file" name="indikator_u" />
+  </form>
+  <!-- Kedai Inovasi -->
+  <section class="section section-kedai" id="kedai-inovasi">
+    <div class="container">
+      <div class="section-heading section-heading-center">
+        <p class="eyebrow eyebrow-center">
+          <span class="eyebrow-line" aria-hidden="true"></span>
+          <span id="kedaiEyebrow"></span>
+          <span class="eyebrow-line" aria-hidden="true"></span>
+        </p>
+        <h2 class="section-title" id="kedaiJudul"></h2>
+        <p class="section-lead" id="kedaiDeskripsi"></p>
+      </div>
+
+      <div class="kedai-tabs" role="tablist" aria-label="Sub menu Kedai Inovasi">
+        <button class="kedai-tab is-active" role="tab" aria-selected="true" aria-controls="kedaiPanelDeskripsi" id="kedaiTabDeskripsi" data-tab="deskripsi">Deskripsi</button>
+        <button class="kedai-tab" role="tab" aria-selected="false" aria-controls="kedaiPanelBerita" id="kedaiTabBerita" data-tab="berita">Berita Seputar Inovasi</button>
+        <button class="kedai-tab" role="tab" aria-selected="false" aria-controls="kedaiPanelLomba" id="kedaiTabLomba" data-tab="lomba">Lomba Inovasi</button>
+      </div>
+
+      <div class="kedai-panels">
+        <div class="kedai-panel is-active" role="tabpanel" id="kedaiPanelDeskripsi" aria-labelledby="kedaiTabDeskripsi" data-panel="deskripsi">
+          <div class="kedai-deskripsi-card">
+            <div class="kedai-deskripsi-icon" aria-hidden="true">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none"><path d="M12 2L13.8 8.2L20 10L13.8 11.8L12 18L10.2 11.8L4 10L10.2 8.2L12 2Z" fill="currentColor"/></svg>
+            </div>
+            <div>
+              <h3 class="kedai-deskripsi-title">Tentang Kedai Inovasi</h3>
+              <p class="kedai-deskripsi-text" id="kedaiDeskripsiLengkap"></p>
+            </div>
+          </div>
+        </div>
+
+        <div class="kedai-panel" role="tabpanel" id="kedaiPanelBerita" aria-labelledby="kedaiTabBerita" data-panel="berita" hidden>
+          <div class="berita-grid" id="beritaList"></div>
+        </div>
+
+        <div class="kedai-panel" role="tabpanel" id="kedaiPanelLomba" aria-labelledby="kedaiTabLomba" data-panel="lomba" hidden>
+          <div class="lomba-wrap">
+            <div class="lomba-intro">
+              <h3 class="lomba-title" id="lombaJudul"></h3>
+              <p class="lomba-desc" id="lombaDeskripsi"></p>
+              <p class="lomba-note" id="lombaCatatanAkses"></p>
+            </div>
+
+            <div class="lomba-gate" id="lombaGate">
+              <div class="lomba-gate-card">
+                <div class="lomba-gate-icon" aria-hidden="true">
+                  <svg width="28" height="28" viewBox="0 0 24 24" fill="none"><rect x="5" y="10" width="14" height="10" rx="2" stroke="currentColor" stroke-width="1.6"/><path d="M8 10V7a4 4 0 118 0v3" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+                </div>
+                <div>
+                  <p class="lomba-gate-title">Akses PIC OPD</p>
+                  <p class="lomba-gate-text">Silakan login untuk mengisi dan mengunggah indikator lomba inovasi. Akses diberikan oleh admin.</p>
+                  <button type="button" class="btn btn-primary" id="lombaLoginBtn">Login PIC OPD</button>
+                </div>
+              </div>
+            </div>
+
+            <div class="lomba-form-wrap" id="lombaFormWrap" hidden>
+              <div class="lomba-userbar">
+                <span class="lomba-userbar-text">Login sebagai: <strong id="lombaUserEmail"></strong></span>
+                <button type="button" class="btn btn-ghost btn-small" id="lombaLogoutBtn">Keluar</button>
+              </div>
+
+              <form class="lomba-form" id="lombaForm" name="lomba-inovasi" method="POST" data-netlify="true" netlify-honeypot="bot-field" enctype="multipart/form-data">
+                <input type="hidden" name="form-name" value="lomba-inovasi">
+                <p class="sr-only"><label>Jangan isi: <input name="bot-field"></label></p>
+
+                <div class="form-grid">
+                  <div class="form-group">
+                    <label class="form-label" for="lombaNamaPic" id="lombaNamaPicLabel">Nama PIC</label>
+                    <input class="form-input" type="text" id="lombaNamaPic" name="nama_pic" required>
+                  </div>
+                  <div class="form-group">
+                    <label class="form-label" for="lombaOpd" id="lombaOpdLabel">Nama OPD</label>
+                    <input class="form-input" type="text" id="lombaOpd" name="nama_opd" required>
+                  </div>
+                  <div class="form-group">
+                    <label class="form-label" for="lombaEmailPic" id="lombaEmailPicLabel">Email PIC</label>
+                    <input class="form-input" type="email" id="lombaEmailPic" name="email_pic" required>
+                  </div>
+                  <div class="form-group">
+                    <label class="form-label" for="lombaHp" id="lombaHpLabel">No. HP/WhatsApp</label>
+                    <input class="form-input" type="text" id="lombaHp" name="no_hp">
+                  </div>
+                </div>
+
+                <div class="form-group">
+                  <label class="form-label" for="lombaNamaInovasi" id="lombaNamaInovasiLabel">Nama Inovasi</label>
+                  <input class="form-input" type="text" id="lombaNamaInovasi" name="nama_inovasi" required>
+                </div>
+                <div class="form-group">
+                  <label class="form-label" for="lombaDeskripsiInovasi" id="lombaDeskripsiInovasiLabel">Deskripsi Singkat Inovasi</label>
+                  <textarea class="form-input form-textarea" id="lombaDeskripsiInovasi" name="deskripsi_inovasi" rows="4" required></textarea>
+                </div>
+
+                <div class="indikator-form-head">
+                  <h4 class="indikator-form-title">Upload Indikator Inovasi Daerah</h4>
+                  <p class="indikator-form-sub">Unggah dokumen pendukung untuk setiap indikator (format: PDF, JPG, atau PNG).</p>
+                </div>
+                <div class="indikator-form-list" id="lombaIndikatorList"></div>
+
+                <button type="submit" class="btn btn-primary" id="lombaSubmitBtn">Kirim Pengajuan Lomba</button>
+                <p class="form-note" id="lombaFormNote" role="status" aria-live="polite"></p>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
   <!-- Quote band -->
   <section class="quote-band">
     <div class="container quote-band-inner">
@@ -329,5 +481,7 @@
   </script>
 </body>
 </html>
+
+
 
 

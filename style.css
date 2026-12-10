@@ -1545,3 +1545,249 @@ input, textarea {
     scroll-behavior: auto !important;
   }
 }
+/* =========================================
+   CHART (nilai di atas bar)
+   ========================================= */
+.bars {
+  align-items: flex-end;
+  height: 170px;
+  padding-top: 20px;
+}
+.bar {
+  position: relative;
+}
+.bar-value {
+  position: absolute;
+  top: -22px;
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: 11px;
+  font-weight: 800;
+  color: #1a6f60;
+  line-height: 1;
+  white-space: nowrap;
+}
+.bar-year {
+  position: absolute;
+  bottom: -24px;
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--ink-soft);
+  white-space: nowrap;
+}
+.bar span { position: static; transform: none; }
+
+/* =========================================
+   PROGRAM DETAIL (dokumen / inovasi OPD)
+   ========================================= */
+.program-toggle {
+  margin-top: 16px;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 14px;
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--teal);
+  background: var(--teal-pale);
+  border: 1px solid #d6ebe7;
+  border-radius: 10px;
+  transition: all var(--transition);
+}
+.program-toggle:hover { background: #dff2ee; transform: translateY(-1px); }
+.program-toggle-icon { transition: transform var(--transition); }
+.program-toggle[aria-expanded="true"] .program-toggle-icon { transform: rotate(180deg); }
+
+.program-detail { margin-top: 18px; }
+.program-detail[hidden] { display: none !important; }
+.program-detail-inner {
+  padding: 20px;
+  background: #fbfdfd;
+  border: 1px solid #e3ecea;
+  border-radius: 14px;
+}
+.program-detail-head { margin-bottom: 16px; }
+.program-detail-title { font-size: 15px; font-weight: 800; color: var(--ink); margin-bottom: 4px; }
+.program-detail-sub { font-size: 13px; color: var(--ink-muted); line-height: 1.7; }
+
+.doc-list { display: grid; gap: 12px; }
+.doc-item {
+  display: grid;
+  grid-template-columns: 42px minmax(0,1fr) auto;
+  gap: 14px;
+  align-items: center;
+  padding: 14px 16px;
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+}
+.doc-icon {
+  width: 42px; height: 42px;
+  background: var(--blue-pale); color: var(--blue);
+  border-radius: 10px; display:flex; align-items:center; justify-content:center;
+}
+.doc-title { font-size: 14px; font-weight: 700; color: var(--ink); margin-bottom: 3px; line-height: 1.45; }
+.doc-meta { font-size: 12px; color: var(--ink-soft); line-height: 1.6; }
+.doc-download {
+  display: inline-flex; align-items:center; gap:8px;
+  padding: 10px 14px; font-size: 12px; font-weight: 700; color: var(--teal);
+  background: var(--teal-pale); border-radius: 9px; white-space: nowrap;
+  text-decoration: none; transition: all var(--transition);
+}
+.doc-download:hover { background: #dcede8; }
+.doc-empty, .indikator-empty { font-size: 12px; color: #98a6b5; font-style: italic; }
+.empty-note { font-size: 14px; color: var(--ink-muted); padding: 10px 0; }
+
+/* Inovasi OPD */
+.inovasi-list { display: grid; gap: 16px; }
+.inovasi-card {
+  background: #fff; border: 1px solid var(--line); border-radius: 14px; padding: 20px;
+}
+.inovasi-card-head { display:flex; align-items:flex-start; justify-content:space-between; gap:16px; margin-bottom: 10px; flex-wrap:wrap; }
+.inovasi-name { font-size: 16px; font-weight: 800; color: var(--ink); margin-bottom: 4px; }
+.inovasi-meta { font-size: 12px; color: var(--ink-soft); font-weight: 600; }
+.inovasi-ringkasan { font-size: 14px; line-height: 1.75; color: var(--ink-muted); margin-bottom: 16px; }
+.indikator-heading { font-size: 13px; font-weight: 800; color: var(--ink); margin-bottom: 10px; }
+.indikator-list { list-style: none; padding:0; margin:0; display:grid; gap: 0; border:1px solid var(--line-light); border-radius: 10px; overflow:hidden; }
+.indikator-item {
+  display:grid; grid-template-columns: 44px minmax(0,1fr) auto; gap: 12px; align-items:center;
+  padding: 10px 14px; background:#fff; border-bottom:1px solid var(--line-light); font-size: 13px;
+}
+.indikator-item:last-child { border-bottom: none; }
+.indikator-item:nth-child(even) { background: #fafcfc; }
+.indikator-no { font-weight: 800; color: #8aa7a0; font-variant-numeric: tabular-nums; }
+.indikator-name { color: var(--ink); line-height: 1.6; }
+.indikator-link {
+  display:inline-flex; align-items:center; gap:8px; font-size: 12px; font-weight: 700;
+  color: var(--teal); text-decoration:none; white-space:nowrap;
+}
+.indikator-link:hover { text-decoration: underline; }
+.file-badge {
+  display:inline-block; padding:3px 7px; font-size: 10px; font-weight: 800; letter-spacing:0.03em;
+  background:#eef6f4; color:#1a7a67; border-radius: 6px; border:1px solid #d7ebe6;
+}
+
+/* =========================================
+   PERSONIL (Tentang)
+   ========================================= */
+.personil-block { margin-top: 56px; padding-top: 40px; border-top: 1px solid var(--line); }
+.personil-head { margin-bottom: 28px; }
+.personil-title { font-size: clamp(22px, 3vw, 30px); line-height: 1.25; font-weight: 800; color: var(--ink); letter-spacing: -0.02em; }
+.personil-grid { display:grid; grid-template-columns: repeat(4, minmax(0,1fr)); gap: 22px; }
+.personil-card { background: #fff; border:1px solid var(--line); border-radius: 18px; overflow:hidden; box-shadow: 0 4px 14px rgba(20,35,59,0.03); }
+.personil-photo-wrap { aspect-ratio: 4 / 4.2; background: #eef4f6; overflow:hidden; }
+.personil-photo { width:100%; height:100%; object-fit: cover; display:block; }
+.personil-photo-fallback { width:100%; height:100%; display:flex; align-items:center; justify-content:center; color:#8aa3b2; background: linear-gradient(180deg,#eef5f7,#e8f0f3); }
+.personil-body { padding: 18px 18px 20px; }
+.personil-name { font-size: 16px; font-weight: 800; color: var(--ink); margin-bottom: 4px; line-height:1.35; }
+.personil-role { font-size: 13px; font-weight: 600; color: var(--teal); margin-bottom: 10px; line-height:1.5; }
+.personil-contact { font-size: 12px; color: var(--ink-muted); line-height: 1.7; word-break: break-word; }
+.personil-contact-label { font-weight: 700; color: var(--ink-soft); }
+/* =========================================
+   KEDAI INOVASI
+   ========================================= */
+.section-kedai { background: #f7fafb; }
+.kedai-tabs {
+  display:flex; gap: 10px; justify-content:center; flex-wrap:wrap;
+  margin: 0 auto 30px;
+}
+.kedai-tab {
+  padding: 12px 20px; font-size: 14px; font-weight: 700; color: var(--ink-muted);
+  background: #fff; border:1px solid var(--line); border-radius: 10px;
+  transition: all var(--transition);
+}
+.kedai-tab:hover { color: var(--teal); border-color:#cfe3de; background:#fbfefd; }
+.kedai-tab.is-active { color:#fff; background: var(--teal); border-color: var(--teal); box-shadow: 0 6px 16px rgba(26,143,122,0.18); }
+.kedai-panels { margin-top: 10px; }
+.kedai-panel[hidden] { display:none !important; }
+
+.kedai-deskripsi-card {
+  max-width: 900px; margin: 0 auto; background:#fff; border:1px solid var(--line); border-radius: 20px;
+  padding: 32px; display:flex; gap: 22px; align-items:flex-start;
+  box-shadow: 0 8px 24px rgba(20,35,59,0.04);
+}
+.kedai-deskripsi-icon {
+  width: 56px; height:56px; background: var(--teal-pale); color: var(--teal); border-radius: 16px;
+  display:flex; align-items:center; justify-content:center; flex-shrink:0;
+}
+.kedai-deskripsi-title { font-size: 20px; font-weight: 800; color: var(--ink); margin-bottom: 10px; }
+.kedai-deskripsi-text { font-size: 16px; line-height: 1.9; color: var(--ink-muted); white-space: pre-line; }
+
+/* Berita */
+.berita-grid { display:grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 24px; }
+.berita-card { background:#fff; border:1px solid var(--line); border-radius: 18px; overflow:hidden; box-shadow: 0 4px 14px rgba(20,35,59,0.03); }
+.berita-cover { aspect-ratio: 16 / 9; background:#edf3f5; overflow:hidden; }
+.berita-cover img { width:100%; height:100%; object-fit: cover; display:block; }
+.berita-cover-fallback { display:flex; align-items:center; justify-content:center; color:#8aa3b2; }
+.berita-body { padding: 20px; }
+.berita-date { font-size: 12px; font-weight: 700; color: var(--teal); margin-bottom: 8px; letter-spacing:0.01em; }
+.berita-title { font-size: 18px; line-height: 1.45; font-weight: 800; color: var(--ink); margin-bottom: 10px; }
+.berita-excerpt { font-size: 14px; line-height: 1.8; color: var(--ink-muted); }
+.berita-detail { margin-top: 14px; }
+.berita-detail summary { cursor:pointer; font-size: 13px; font-weight: 700; color: var(--teal); }
+.berita-content { margin-top: 12px; font-size: 14px; line-height: 1.85; color: var(--ink-muted); }
+
+/* Lomba */
+.lomba-wrap { max-width: 980px; margin: 0 auto; display:grid; gap: 24px; }
+.lomba-intro { text-align:left; }
+.lomba-title { font-size: 24px; font-weight: 800; color: var(--ink); margin-bottom: 10px; }
+.lomba-desc { font-size: 15px; line-height: 1.85; color: var(--ink-muted); margin-bottom: 10px; }
+.lomba-note {
+  font-size: 13px; line-height: 1.7; color: #6a5a1a; background:#fbf7e8; border:1px solid #efe3b8;
+  padding: 12px 14px; border-radius: 10px;
+}
+.lomba-gate-card {
+  background:#fff; border:1px solid var(--line); border-radius: 18px; padding: 28px;
+  display:flex; gap: 20px; align-items:flex-start;
+}
+.lomba-gate-icon {
+  width: 56px; height:56px; background:#f3f6fb; color:#4a6fa8; border-radius: 14px;
+  display:flex; align-items:center; justify-content:center; flex-shrink:0;
+}
+.lomba-gate-title { font-size: 18px; font-weight: 800; color: var(--ink); margin-bottom: 6px; }
+.lomba-gate-text { font-size: 14px; line-height: 1.8; color: var(--ink-muted); margin-bottom: 16px; max-width: 620px; }
+
+.lomba-form-wrap { background:#fff; border:1px solid var(--line); border-radius: 20px; padding: 28px; box-shadow: 0 8px 24px rgba(20,35,59,0.04); }
+.lomba-userbar {
+  display:flex; align-items:center; justify-content:space-between; gap:16px; flex-wrap:wrap;
+  padding: 12px 14px; margin-bottom: 22px; background:#f6fbfa; border:1px solid #dcefeb; border-radius: 10px;
+}
+.lomba-userbar-text { font-size: 13px; color: var(--ink-muted); }
+.btn-small { padding: 8px 12px; font-size: 13px; }
+
+.lomba-form { display:grid; gap: 18px; }
+.form-grid { display:grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 18px; }
+.form-input-file { padding: 10px 12px; background:#fff; }
+.indikator-form-head { margin-top: 10px; padding-top: 18px; border-top: 1px solid var(--line); }
+.indikator-form-title { font-size: 17px; font-weight: 800; color: var(--ink); margin-bottom: 6px; }
+.indikator-form-sub { font-size: 13px; color: var(--ink-muted); line-height: 1.7; }
+.indikator-form-list { display:grid; gap: 14px; }
+.indikator-form-item {
+  padding: 14px 16px; background:#fbfcfd; border:1px solid var(--line-light); border-radius: 12px;
+}
+.indikator-form-label { display:flex; gap:10px; align-items:flex-start; font-size: 14px; font-weight: 700; color: var(--ink); margin-bottom: 10px; line-height: 1.6; }
+.indikator-form-code { color: var(--teal); min-width: 22px; text-transform: lowercase; }
+.indikator-form-hint { margin-top: 8px; font-size: 12px; color: var(--ink-soft); }
+.sr-only { position:absolute !important; width:1px; height:1px; padding:0; margin:-1px; overflow:hidden; clip:rect(1px,1px,1px,1px); white-space:nowrap; border:0; }
+
+/* responsive additions */
+@media (max-width: 980px) {
+  .personil-grid { grid-template-columns: repeat(2, minmax(0,1fr)); }
+  .berita-grid { grid-template-columns: repeat(2, minmax(0,1fr)); }
+}
+@media (max-width: 720px) {
+  .kedai-deskripsi-card { flex-direction:column; padding: 24px; }
+  .lomba-gate-card { flex-direction:column; }
+  .form-grid { grid-template-columns: 1fr; }
+  .doc-item { grid-template-columns: 42px minmax(0,1fr); }
+  .doc-action { grid-column: 1 / -1; }
+  .indikator-item { grid-template-columns: 36px minmax(0,1fr); }
+  .indikator-action { grid-column: 1 / -1; padding-left: 48px; }
+}
+@media (max-width: 540px) {
+  .personil-grid { grid-template-columns: 1fr; }
+  .berita-grid { grid-template-columns: 1fr; }
+  .lomba-form-wrap { padding: 20px; }
+}

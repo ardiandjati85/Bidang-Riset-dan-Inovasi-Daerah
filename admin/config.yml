@@ -2,7 +2,7 @@
   name: git-gateway
   branch: main
 
-# Publikasi media (gambar) lewat admin
+# Publikasi media (gambar/dokumen) lewat admin
 media_folder: "assets/uploads"
 public_folder: "/assets/uploads"
 
@@ -72,13 +72,14 @@ collections:
               - { label: "Judul Kartu Visual", name: "kartuJudul", widget: "string" }
               - { label: "Label Chart", name: "kartuLabel", widget: "string" }
               - { label: "Badge Chart", name: "kartuBadge", widget: "string" }
-              - label: "Bar Chart"
+              - label: "Bar Chart (Skor Indeks)"
                 name: "kartuBars"
                 widget: "list"
-                summary: "{{fields.tahun}}: {{fields.tinggi}}"
+                summary: "{{fields.tahun}}: {{fields.nilai}}"
                 fields:
                   - { label: "Tahun / Label", name: "tahun", widget: "string" }
-                  - { label: "Tinggi (mis. 86%)", name: "tinggi", widget: "string" }
+                  - { label: "Tinggi Bar (mis. 86%)", name: "tinggi", widget: "string" }
+                  - { label: "Nilai (angka yang tampil)", name: "nilai", widget: "string" }
                   - { label: "Aktif (highlight)", name: "aktif", widget: "boolean", required: false, default: false }
               - label: "Poin Kartu Visual"
                 name: "kartuPoin"
@@ -107,6 +108,16 @@ collections:
                 fields:
                   - { label: "Judul", name: "judul", widget: "string" }
                   - { label: "Deskripsi", name: "deskripsi", widget: "text" }
+              - { label: "Judul Bagian Personil", name: "personilJudul", widget: "string" }
+              - label: "Personil Bidang Riset & Inovasi"
+                name: "personil"
+                widget: "list"
+                summary: "{{fields.nama}} - {{fields.jabatan}}"
+                fields:
+                  - { label: "Nama", name: "nama", widget: "string" }
+                  - { label: "Jabatan", name: "jabatan", widget: "string" }
+                  - { label: "Kontak (HP/Email)", name: "kontak", widget: "string", required: false }
+                  - { label: "Foto", name: "foto", widget: "image", required: false }
 
           - label: "Fokus Riset"
             name: "fokus"
@@ -141,6 +152,74 @@ collections:
                   - { label: "Warna Tag", name: "warnaTag", widget: "select", options: ["teal", "blue", "amber"], default: "teal" }
                   - { label: "Judul", name: "judul", widget: "string" }
                   - { label: "Deskripsi", name: "deskripsi", widget: "text" }
+                  - { label: "Tipe Konten", name: "tipe", widget: "select", options: ["dokumen", "inovasi-opd"], default: "dokumen", hint: "dokumen = daftar file unduhan; inovasi-opd = daftar inovasi + indikator" }
+                  - label: "Daftar Dokumen (untuk tipe dokumen)"
+                    name: "dokumen"
+                    widget: "list"
+                    required: false
+                    summary: "{{fields.judul}} ({{fields.tahun}})"
+                    fields:
+                      - { label: "Judul Dokumen", name: "judul", widget: "string" }
+                      - { label: "Tahun", name: "tahun", widget: "string", required: false }
+                      - { label: "Deskripsi", name: "deskripsi", widget: "string", required: false }
+                      - { label: "File (PDF/JPG/PNG/dokumen)", name: "file", widget: "file", required: false }
+                  - label: "Daftar Inovasi OPD (untuk tipe inovasi-opd)"
+                    name: "inovasiOpd"
+                    widget: "list"
+                    required: false
+                    summary: "{{fields.namaInovasi}} - {{fields.opd}}"
+                    fields:
+                      - { label: "Nama Inovasi", name: "namaInovasi", widget: "string" }
+                      - { label: "OPD", name: "opd", widget: "string", required: false }
+                      - { label: "Tahun", name: "tahun", widget: "string", required: false }
+                      - { label: "Ringkasan", name: "ringkasan", widget: "text", required: false }
+                      - label: "Indikator & Dokumen"
+                        name: "indikator"
+                        widget: "list"
+                        summary: "{{fields.nama}}"
+                        fields:
+                          - { label: "Nama Indikator", name: "nama", widget: "string" }
+                          - { label: "File (PDF/JPG/PNG)", name: "file", widget: "file", required: false }
+
+          - label: "Kedai Inovasi"
+            name: "kedaiInovasi"
+            widget: "object"
+            fields:
+              - { label: "Eyebrow", name: "eyebrow", widget: "string" }
+              - { label: "Judul", name: "judul", widget: "string" }
+              - { label: "Deskripsi Singkat", name: "deskripsi", widget: "text" }
+              - { label: "Deskripsi Lengkap (sub menu Deskripsi)", name: "deskripsiLengkap", widget: "text" }
+              - label: "Berita Seputar Inovasi"
+                name: "berita"
+                widget: "list"
+                summary: "{{fields.tanggal}} - {{fields.judul}}"
+                fields:
+                  - { label: "Judul", name: "judul", widget: "string" }
+                  - { label: "Tanggal (YYYY-MM-DD)", name: "tanggal", widget: "string", required: false }
+                  - { label: "Ringkasan", name: "ringkasan", widget: "text", required: false }
+                  - { label: "Gambar", name: "gambar", widget: "image", required: false }
+                  - { label: "Isi Berita", name: "isi", widget: "text", required: false }
+              - label: "Lomba Inovasi (Pengaturan)"
+                name: "lomba"
+                widget: "object"
+                fields:
+                  - { label: "Judul", name: "judul", widget: "string" }
+                  - { label: "Deskripsi", name: "deskripsi", widget: "text" }
+                  - { label: "Catatan Akses PIC OPD", name: "catatanAkses", widget: "text" }
+                  - { label: "Label Nama PIC", name: "formNamaLabel", widget: "string" }
+                  - { label: "Label Nama OPD", name: "formOpdLabel", widget: "string" }
+                  - { label: "Label Email PIC", name: "formEmailLabel", widget: "string" }
+                  - { label: "Label No HP", name: "formHpLabel", widget: "string" }
+                  - { label: "Label Nama Inovasi", name: "formNamaInovasiLabel", widget: "string" }
+                  - { label: "Label Deskripsi Inovasi", name: "formDeskripsiLabel", widget: "string" }
+                  - { label: "Teks Tombol Kirim", name: "formTombol", widget: "string" }
+                  - label: "Daftar Indikator (a-u)"
+                    name: "indikator"
+                    widget: "list"
+                    summary: "{{fields.kode}}. {{fields.nama}}"
+                    fields:
+                      - { label: "Kode (a,b,c,...)", name: "kode", widget: "string" }
+                      - { label: "Nama Indikator", name: "nama", widget: "string" }
 
           - label: "Kutipan"
             name: "kutipan"
@@ -178,4 +257,3 @@ collections:
               - { label: "Nama", name: "nama", widget: "string" }
               - { label: "Tagline", name: "tagline", widget: "string" }
               - { label: "Teks Copyright", name: "copyright", widget: "string" }
-
