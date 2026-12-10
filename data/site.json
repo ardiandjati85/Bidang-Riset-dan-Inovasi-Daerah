@@ -33,7 +33,7 @@
     "tombolUtamaLink": "https://risda-bapperida.netlify.app/#program",
     "judulBaris1": " Mendorong Riset,",
     "judulBaris2": " ",
-    "kartuBadge": "",
+    "kartuBadge": " ",
     "tombolKedua": "Tentang Kami",
     "tombolUtama": "Lihat Program",
     "eyebrow": "BIDANG RISET DAN INOVASI DAERAH",
@@ -49,27 +49,27 @@
       {
         "aktif": false,
         "tahun": "2022",
-        "tinggi": "31.52%"
+        "tinggi": "31.52"
       },
       {
         "aktif": false,
         "tahun": "2023",
-        "tinggi": "34.54%"
+        "tinggi": "34.54"
       },
       {
         "aktif": true,
         "tahun": "2024",
-        "tinggi": "36.73%"
+        "tinggi": "36.73"
       },
       {
         "aktif": false,
         "tahun": "2025",
-        "tinggi": "11.90%"
+        "tinggi": "11.90"
       },
       {
         "aktif": false,
         "tahun": "2026",
-        "tinggi": "34.83%"
+        "tinggi": "34.83"
       }
     ],
     "stats": [
