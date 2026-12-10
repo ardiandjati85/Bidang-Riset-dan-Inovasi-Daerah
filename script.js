@@ -452,6 +452,7 @@
   }
 
   function initInteractions() {
+    document.documentElement.classList.add('js');
     const navbar = $('navbar');
     const navToggle = $('navToggle');
     const navMenu = $('navMenu');
@@ -754,9 +755,36 @@
     }
   }
 
+  function initReveal() {
+    const targets = [
+      ...document.querySelectorAll('.section-heading, .about-visual, .about-content, .personil-card, .fokus-card, .program-card, .kedai-deskripsi-card, .berita-card, .lomba-gate-card, .lomba-form-wrap, .quote-inner, .kontak-info, .kontak-form-card, .visual-card')
+    ];
+    const seen = new Set();
+    const items = targets.filter((el) => {
+      if (!(el instanceof HTMLElement) || seen.has(el)) return false;
+      seen.add(el); el.classList.add('reveal'); return true;
+    });
+    if (!items.length) return;
+    const prefersReduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (prefersReduced || !('IntersectionObserver' in window)) {
+      items.forEach((el) => el.classList.add('is-visible'));
+      return;
+    }
+    const obs = new IntersectionObserver((entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('is-visible');
+          obs.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.12, rootMargin: '0px 0px -30px 0px' });
+    items.forEach((el, i) => { el.style.transitionDelay = (Math.min(i % 6, 5) * 60) + 'ms'; obs.observe(el); });
+  }
+
   // Boot
   loadData().then((data) => {
     if (data) render(data);
     initInteractions();
+    initReveal();
   });
 })();
