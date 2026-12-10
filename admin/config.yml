@@ -189,6 +189,8 @@ collections:
               - { label: "Judul", name: "judul", widget: "string" }
               - { label: "Deskripsi Singkat", name: "deskripsi", widget: "text" }
               - { label: "Deskripsi Lengkap (sub menu Deskripsi)", name: "deskripsiLengkap", widget: "text" }
+              - { label: "Logo Kedai Inovasi", name: "logo", widget: "image", required: false }
+              - { label: "Teks Alt Logo", name: "logoAlt", widget: "string", required: false }
               - label: "Berita Seputar Inovasi"
                 name: "berita"
                 widget: "list"

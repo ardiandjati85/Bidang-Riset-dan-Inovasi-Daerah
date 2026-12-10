@@ -1791,3 +1791,17 @@ input, textarea {
   .berita-grid { grid-template-columns: 1fr; }
   .lomba-form-wrap { padding: 20px; }
 }
+
+/* Kedai Inovasi logo */
+.kedai-brand-mark {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 18px;
+}
+.kedai-logo {
+  width: min(220px, 60vw);
+  height: auto;
+  display: block;
+  object-fit: contain;
+  filter: drop-shadow(0 8px 20px rgba(20, 35, 59, 0.10));
+}

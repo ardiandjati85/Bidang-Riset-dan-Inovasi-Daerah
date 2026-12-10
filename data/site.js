@@ -450,7 +450,8 @@ window.SITE_DATA = {
                                                              "nama":  "Jumlah Inovasi Daerah"
                                                          }
                                                      ]
-                                   }
+                                   },
+                         "logo":  "assets/kedai-inovasi.png",
+                         "logoAlt":  "Logo Kedai Inovasi"
                      }
 };
-

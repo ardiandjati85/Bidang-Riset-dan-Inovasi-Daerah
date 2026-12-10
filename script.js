@@ -331,6 +331,12 @@
     setText('kedaiJudul', kedai.judul || '');
     setText('kedaiDeskripsi', kedai.deskripsi || '');
     setText('kedaiDeskripsiLengkap', kedai.deskripsiLengkap || '');
+    const kedaiLogo = kedaiLogo;
+    if (kedaiLogo) {
+      const logo = safeUrl(kedai.logo) || 'assets/kedai-inovasi.png';
+      kedaiLogo.setAttribute('src', logo);
+      kedaiLogo.setAttribute('alt', kedai.logoAlt || 'Logo Kedai Inovasi');
+    }
 
     // Berita
     const berita = Array.isArray(kedai.berita) ? kedai.berita : [];
