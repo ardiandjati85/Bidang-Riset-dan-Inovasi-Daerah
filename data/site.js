@@ -356,7 +356,8 @@ window.SITE_DATA = {
                          "lomba":  {
                                        "judul":  "Lomba Inovasi Daerah",
                                        "deskripsi":  "Perangkat Daerah dapat mengajukan inovasi melalui formulir di bawah ini. Siapkan dokumen pendukung untuk setiap indikator yang diperlukan (PDF, JPG, atau PNG).",
-                                       "catatanAkses":  "Menu ini diperuntukkan bagi PIC OPD yang telah mendapat izin akses dari admin. Silakan login untuk mengisi formulir.",
+                                       "catatanAkses":  "Formulir pengajuan diisi melalui Google Form. PIC OPD menyiapkan dokumen indikator (PDF/JPG/PNG) lalu mengisi form melalui tombol di bawah.",
+                                       "formUrl":  "https://forms.gle/kVh1xMSz7FE4bSCSA",
                                        "formNamaLabel":  "Nama PIC",
                                        "formOpdLabel":  "Nama OPD",
                                        "formEmailLabel":  "Email PIC",
