@@ -174,13 +174,7 @@ collections:
                       - { label: "OPD", name: "opd", widget: "string", required: false }
                       - { label: "Tahun", name: "tahun", widget: "string", required: false }
                       - { label: "Ringkasan", name: "ringkasan", widget: "text", required: false }
-                      - label: "Indikator & Dokumen"
-                        name: "indikator"
-                        widget: "list"
-                        summary: "{{fields.nama}}"
-                        fields:
-                          - { label: "Nama Indikator", name: "nama", widget: "string" }
-                          - { label: "File (PDF/JPG/PNG)", name: "file", widget: "file", required: false }
+                      - { label: "Dokumen Inovasi (PDF/JPG/PNG)", name: "dokumen", widget: "file", required: false }
 
           - label: "Kedai Inovasi"
             name: "kedaiInovasi"
