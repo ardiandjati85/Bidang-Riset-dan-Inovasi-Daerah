@@ -247,19 +247,10 @@
 
       if (tipe === 'inovasi-opd') {
         const list = inovasiOpd.map((inv) => {
-          const indikator = Array.isArray(inv.indikator) ? inv.indikator : [];
-          const indikatorHTML = indikator.map((ind, i) => {
-            const url = safeUrl(ind.file);
-            const aksi = url
-              ? `<a class="indikator-link" href="${esc(url)}" target="_blank" rel="noopener" download>Unduh <span class="file-badge">${esc(fileLabel(url))}</span></a>`
-              : `<span class="indikator-empty">Belum ada file</span>`;
-            return `
-              <li class="indikator-item">
-                <span class="indikator-no">${esc(String(i + 1).padStart(2,'0'))}</span>
-                <span class="indikator-name">${esc(ind.nama || '')}</span>
-                <span class="indikator-action">${aksi}</span>
-              </li>`;
-          }).join('');
+          const url = safeUrl(inv.dokumen || ((Array.isArray(inv.indikator) && inv.indikator[0]) ? inv.indikator[0].file : ''));
+          const dokumenAksi = url
+            ? `<a class="indikator-link" href="${esc(url)}" target="_blank" rel="noopener" download>Unduh <span class="file-badge">${esc(fileLabel(url))}</span></a>`
+            : `<span class="indikator-empty">Belum ada dokumen</span>`;
           return `
             <div class="inovasi-card">
               <div class="inovasi-card-head">
@@ -272,11 +263,17 @@
               ${inv.ringkasan ? `<p class="inovasi-ringkasan">${esc(inv.ringkasan)}</p>` : ''}
               <details class="indikator-details">
                 <summary class="indikator-summary">
-                  <span>Indikator &amp; Dokumen Pendukung</span>
+                  <span>Dokumen Inovasi</span>
                   <svg class="indikator-summary-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 9l6 6 6-6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
                 </summary>
                 <div class="indikator-wrap">
-                  <ul class="indikator-list">${indikatorHTML || '<li class="indikator-item indikator-item-empty">Belum ada indikator.</li>'}</ul>
+                  <ul class="indikator-list">
+                    <li class="indikator-item">
+                      <span class="indikator-no">01</span>
+                      <span class="indikator-name">Dokumen Inovasi</span>
+                      <span class="indikator-action">${dokumenAksi}</span>
+                    </li>
+                  </ul>
                 </div>
               </details>
             </div>`;
@@ -285,7 +282,7 @@
           <div class="program-detail-inner">
             <div class="program-detail-head">
               <p class="program-detail-title">Daftar Inovasi OPD</p>
-              <p class="program-detail-sub">Nama inovasi beserta indikator yang dapat diunduh (PDF/JPG/PNG).</p>
+              <p class="program-detail-sub">Nama inovasi beserta dokumen inovasi yang dapat diunduh (PDF/JPG/PNG).</p>
             </div>
             <div class="inovasi-list">${list || '<p class="empty-note">Belum ada data inovasi OPD. Silakan tambahkan melalui panel admin.</p>'}</div>
           </div>`;
