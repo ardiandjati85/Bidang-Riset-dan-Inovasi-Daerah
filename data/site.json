@@ -133,22 +133,34 @@
     "personilJudul": "Personil Bidang Riset dan Inovasi Daerah",
     "personil": [
       {
-        "nama": "Nama Personil 1",
-        "jabatan": "Kepala Bidang",
-        "kontak": "-",
-        "foto": ""
+        "nama": "Karim Latuconsina, SE, MM",
+        "jabatan": "Kepala Bidang Riset dan Inovasi Daerah",
+        "kontak": "081295754448",
+        "foto": "/assets/uploads/K Latuconsina.png"
       },
       {
-        "nama": "Nama Personil 2",
-        "jabatan": "Analis",
-        "kontak": "-",
-        "foto": ""
+        "nama": "Ardian Jati, S.IP",
+        "jabatan": "Perencana Ahli Pertama",
+        "kontak": "082381383068",
+        "foto": "/assets/uploads/A Jati.png"
       },
       {
-        "nama": "Nama Personil 3",
-        "jabatan": "Staf",
-        "kontak": "-",
-        "foto": ""
+        "nama": "Ummi Athiyah Sangadji, SE",
+        "jabatan": "Pelaksana Inovasi Daerah",
+        "kontak": "085212260770",
+        "foto": "/assets/uploads/UM Sangadji.png"
+      },
+      {
+        "nama": "Yahya Wijaya",
+        "jabatan": "Riset dan Pengembangan Daerah",
+        "kontak": "082197956531",
+        "foto": "/assets/uploads/Y Wijaya.png"
+      },
+      {
+        "nama": "Camelia Inda Tasijawa",
+        "jabatan": "Riset dan Pengembangan Daerah",
+        "kontak": "082189590670",
+        "foto": "/assets/uploads/CI Tasijawa.png"
       }
     ]
   },
