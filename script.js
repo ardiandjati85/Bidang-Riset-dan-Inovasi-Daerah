@@ -371,26 +371,18 @@
     setText('lombaJudul', lomba.judul || 'Lomba Inovasi Daerah');
     setText('lombaDeskripsi', lomba.deskripsi || '');
     setText('lombaCatatanAkses', lomba.catatanAkses || '');
-    setText('lombaNamaPicLabel', lomba.formNamaLabel || 'Nama PIC');
-    setText('lombaOpdLabel', lomba.formOpdLabel || 'Nama OPD');
-    setText('lombaEmailPicLabel', lomba.formEmailLabel || 'Email PIC');
-    setText('lombaHpLabel', lomba.formHpLabel || 'No. HP/WhatsApp');
-    setText('lombaNamaInovasiLabel', lomba.formNamaInovasiLabel || 'Nama Inovasi');
-    setText('lombaDeskripsiInovasiLabel', lomba.formDeskripsiLabel || 'Deskripsi Singkat Inovasi');
-    setText('lombaSubmitBtn', lomba.formTombol || 'Kirim Pengajuan Lomba');
+    window.__SITE_LOMBA_FORM_URL__ = lomba.formUrl || '';
 
     const indikator = Array.isArray(lomba.indikator) ? lomba.indikator : [];
     setHTML('lombaIndikatorList', indikator.map((ind, i) => {
       const code = String(ind.kode || String.fromCharCode(97 + i)).toLowerCase();
-      const name = `indikator_${code}`;
       return `
         <div class="indikator-form-item">
-          <label class="indikator-form-label" for="${esc(name)}">
+          <div class="indikator-form-label">
             <span class="indikator-form-code">${esc(code)}.</span>
             <span>${esc(ind.nama || '')}</span>
-          </label>
-          <input class="form-input form-input-file" type="file" id="${esc(name)}" name="${esc(name)}" accept=".pdf,.jpg,.jpeg,.png,application/pdf,image/jpeg,image/png">
-          <p class="indikator-form-hint">Format: PDF, JPG, atau PNG.</p>
+          </div>
+          <p class="indikator-form-hint">Siapkan dokumen pendukung (PDF/JPG/PNG) untuk diunggah di Google Form.</p>
         </div>`;
     }).join(''));
 
@@ -634,48 +626,6 @@ const navbar = $('navbar');
       });
     });
 
-    // Lomba gate (Netlify Identity for PIC OPD)
-    const lombaGate = $('lombaGate');
-    const lombaFormWrap = $('lombaFormWrap');
-    const lombaLoginBtn = $('lombaLoginBtn');
-    const lombaLogoutBtn = $('lombaLogoutBtn');
-    const lombaUserEmail = $('lombaUserEmail');
-
-    const refreshLombaAccess = (user) => {
-      const loggedIn = !!user;
-      if (lombaGate) lombaGate.hidden = loggedIn;
-      if (lombaFormWrap) lombaFormWrap.hidden = !loggedIn;
-      if (lombaUserEmail) lombaUserEmail.textContent = loggedIn ? (user.email || user.user_metadata?.full_name || 'PIC OPD') : '';
-      const emailPic = $('lombaEmailPic');
-      if (loggedIn && emailPic && !emailPic.value && user.email) emailPic.value = user.email;
-    };
-
-    const getIdentity = () => window.netlifyIdentity || null;
-    const identity = getIdentity();
-    if (identity) {
-      identity.on('init', (user) => refreshLombaAccess(user));
-      identity.on('login', (user) => { refreshLombaAccess(user); identity.close(); });
-      identity.on('logout', () => refreshLombaAccess(null));
-      // init in case script already loaded
-      try { identity.init(); } catch (e) { /* ignore */ }
-    } else {
-      refreshLombaAccess(null);
-    }
-
-    if (lombaLoginBtn) {
-      lombaLoginBtn.addEventListener('click', () => {
-        const idn = getIdentity();
-        if (idn) { idn.open('login'); }
-        else { alert('Fitur login PIC OPD aktif setelah dipublish di Netlify (Identity diaktifkan).'); }
-      });
-    }
-    if (lombaLogoutBtn) {
-      lombaLogoutBtn.addEventListener('click', () => {
-        const idn = getIdentity();
-        if (idn) idn.logout();
-      });
-    }
-
     // Contact form (mailto fallback)
     const showNote = (message, type) => {
       if (!formNote) return;
@@ -716,41 +666,22 @@ const navbar = $('navbar');
       });
     }
 
-    // Lomba form (Netlify Forms submit)
-    const lombaForm = $('lombaForm');
-    const lombaFormNote = $('lombaFormNote');
-    const showLombaNote = (message, type) => {
-      if (!lombaFormNote) return;
-      lombaFormNote.textContent = message;
-      lombaFormNote.classList.remove('is-success', 'is-error');
-      if (type) lombaFormNote.classList.add(type);
-    };
-
-    if (lombaForm) {
-      lombaForm.addEventListener('submit', async (e) => {
-        // When opened locally (file://) just let browser handle or show message
-        if (window.location.protocol === 'file:') {
+    // Lomba: link Google Form (opsi 5B). URL diambil dari data kedaiInovasi.lomba.formUrl (fallback placeholder).
+    const lombaFormLink = $('lombaFormLink');
+    const lombaFormLinkNote = $('lombaFormLinkNote');
+    const lombaFormUrl = (window.__SITE_LOMBA_FORM_URL__ || '').trim();
+    if (lombaFormLink) {
+      if (lombaFormUrl && lombaFormUrl !== '#') {
+        lombaFormLink.href = lombaFormUrl;
+        lombaFormLink.classList.remove('is-disabled');
+        if (lombaFormLinkNote) lombaFormLinkNote.textContent = 'Form dibuka di tab baru (Google Form).';
+      } else {
+        lombaFormLink.href = '#';
+        lombaFormLink.addEventListener('click', (e) => {
           e.preventDefault();
-          showLombaNote('Form lomba bisa dikirim setelah website dipublish di Netlify.', 'is-error');
-          return;
-        }
-        e.preventDefault();
-        showLombaNote('Mengirim pengajuan...', '');
-        try {
-          const fd = new FormData(lombaForm);
-          // Ensure form-name exists for Netlify
-          if (!fd.get('form-name')) fd.set('form-name', 'lomba-inovasi');
-          const res = await fetch('/', { method: 'POST', body: fd });
-          if (res.ok) {
-            showLombaNote('Pengajuan berhasil dikirim. Terima kasih.', 'is-success');
-            lombaForm.reset();
-          } else {
-            showLombaNote('Gagal mengirim (server). Coba lagi atau hubungi admin.', 'is-error');
-          }
-        } catch (err) {
-          showLombaNote('Gagal mengirim. Periksa koneksi lalu coba lagi.', 'is-error');
-        }
-      });
+          if (lombaFormLinkNote) lombaFormLinkNote.textContent = 'Link Google Form belum diisi admin. (Isi di admin: Kedai Inovasi → Lomba Inovasi → Link Google Form)';
+        });
+      }
     }
   }
 

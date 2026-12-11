@@ -230,36 +230,7 @@
     </div>
   </section>
 
-  <!-- Hidden static form for Netlify Forms detection -->
-  <form name="lomba-inovasi" netlify netlify-honeypot="bot-field" enctype="multipart/form-data" hidden aria-hidden="true">
-    <input type="text" name="nama_pic" />
-    <input type="text" name="nama_opd" />
-    <input type="email" name="email_pic" />
-    <input type="text" name="no_hp" />
-    <input type="text" name="nama_inovasi" />
-    <textarea name="deskripsi_inovasi"></textarea>
-    <input type="file" name="indikator_a" />
-    <input type="file" name="indikator_b" />
-    <input type="file" name="indikator_c" />
-    <input type="file" name="indikator_d" />
-    <input type="file" name="indikator_e" />
-    <input type="file" name="indikator_f" />
-    <input type="file" name="indikator_g" />
-    <input type="file" name="indikator_h" />
-    <input type="file" name="indikator_i" />
-    <input type="file" name="indikator_j" />
-    <input type="file" name="indikator_k" />
-    <input type="file" name="indikator_l" />
-    <input type="file" name="indikator_m" />
-    <input type="file" name="indikator_n" />
-    <input type="file" name="indikator_o" />
-    <input type="file" name="indikator_p" />
-    <input type="file" name="indikator_q" />
-    <input type="file" name="indikator_r" />
-    <input type="file" name="indikator_s" />
-    <input type="file" name="indikator_t" />
-    <input type="file" name="indikator_u" />
-  </form>
+
   <!-- Kedai Inovasi -->
   <section class="section section-kedai" id="kedai-inovasi">
     <div class="container">
@@ -307,67 +278,23 @@
               <p class="lomba-note" id="lombaCatatanAkses"></p>
             </div>
 
-            <div class="lomba-gate" id="lombaGate">
-              <div class="lomba-gate-card">
-                <div class="lomba-gate-icon" aria-hidden="true">
-                  <svg width="28" height="28" viewBox="0 0 24 24" fill="none"><rect x="5" y="10" width="14" height="10" rx="2" stroke="currentColor" stroke-width="1.6"/><path d="M8 10V7a4 4 0 118 0v3" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
-                </div>
-                <div>
-                  <p class="lomba-gate-title">Akses PIC OPD</p>
-                  <p class="lomba-gate-text">Silakan login untuk mengisi dan mengunggah indikator lomba inovasi. Akses diberikan oleh admin.</p>
-                  <button type="button" class="btn btn-primary" id="lombaLoginBtn">Login PIC OPD</button>
-                </div>
+            <div class="lomba-gate-card">
+              <div class="lomba-gate-icon" aria-hidden="true">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none"><path d="M14 2H7a2 2 0 00-2 2v16a2 2 0 002 2h10a2 2 0 002-2V7l-5-5z" stroke="currentColor" stroke-width="1.6"/><path d="M14 2v5h5M9 13h6M9 17h4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+              </div>
+              <div>
+                <p class="lomba-gate-title">Pengajuan Lomba Inovasi (PIC OPD)</p>
+                <p class="lomba-gate-text">Isi formulir dan unggah dokumen indikator melalui Google Form resmi. Siapkan dokumen indikator (PDF/JPG/PNG) sebelum mengisi.</p>
+                <a class="btn btn-primary" id="lombaFormLink" href="#" target="_blank" rel="noopener noreferrer">Isi Form Lomba Inovasi</a>
+                <p class="form-note" id="lombaFormLinkNote" style="margin-top:10px;"></p>
               </div>
             </div>
 
-            <div class="lomba-form-wrap" id="lombaFormWrap" hidden>
-              <div class="lomba-userbar">
-                <span class="lomba-userbar-text">Login sebagai: <strong id="lombaUserEmail"></strong></span>
-                <button type="button" class="btn btn-ghost btn-small" id="lombaLogoutBtn">Keluar</button>
-              </div>
-
-              <form class="lomba-form" id="lombaForm" name="lomba-inovasi" method="POST" data-netlify="true" netlify-honeypot="bot-field" enctype="multipart/form-data">
-                <input type="hidden" name="form-name" value="lomba-inovasi">
-                <p class="sr-only"><label>Jangan isi: <input name="bot-field"></label></p>
-
-                <div class="form-grid">
-                  <div class="form-group">
-                    <label class="form-label" for="lombaNamaPic" id="lombaNamaPicLabel">Nama PIC</label>
-                    <input class="form-input" type="text" id="lombaNamaPic" name="nama_pic" required>
-                  </div>
-                  <div class="form-group">
-                    <label class="form-label" for="lombaOpd" id="lombaOpdLabel">Nama OPD</label>
-                    <input class="form-input" type="text" id="lombaOpd" name="nama_opd" required>
-                  </div>
-                  <div class="form-group">
-                    <label class="form-label" for="lombaEmailPic" id="lombaEmailPicLabel">Email PIC</label>
-                    <input class="form-input" type="email" id="lombaEmailPic" name="email_pic" required>
-                  </div>
-                  <div class="form-group">
-                    <label class="form-label" for="lombaHp" id="lombaHpLabel">No. HP/WhatsApp</label>
-                    <input class="form-input" type="text" id="lombaHp" name="no_hp">
-                  </div>
-                </div>
-
-                <div class="form-group">
-                  <label class="form-label" for="lombaNamaInovasi" id="lombaNamaInovasiLabel">Nama Inovasi</label>
-                  <input class="form-input" type="text" id="lombaNamaInovasi" name="nama_inovasi" required>
-                </div>
-                <div class="form-group">
-                  <label class="form-label" for="lombaDeskripsiInovasi" id="lombaDeskripsiInovasiLabel">Deskripsi Singkat Inovasi</label>
-                  <textarea class="form-input form-textarea" id="lombaDeskripsiInovasi" name="deskripsi_inovasi" rows="4" required></textarea>
-                </div>
-
-                <div class="indikator-form-head">
-                  <h4 class="indikator-form-title">Upload Indikator Inovasi Daerah</h4>
-                  <p class="indikator-form-sub">Unggah dokumen pendukung untuk setiap indikator (format: PDF, JPG, atau PNG).</p>
-                </div>
-                <div class="indikator-form-list" id="lombaIndikatorList"></div>
-
-                <button type="submit" class="btn btn-primary" id="lombaSubmitBtn">Kirim Pengajuan Lomba</button>
-                <p class="form-note" id="lombaFormNote" role="status" aria-live="polite"></p>
-              </form>
+            <div class="indikator-form-head" style="margin-top:22px;">
+              <h4 class="indikator-form-title">Daftar Indikator yang Perlu Disiapkan (a–u)</h4>
+              <p class="indikator-form-sub">Siapkan dokumen pendukung untuk setiap indikator berikut sebelum mengisi form.</p>
             </div>
+            <div class="indikator-form-list" id="lombaIndikatorList"></div>
           </div>
         </div>
       </div>
@@ -470,18 +397,6 @@
 
   <script src="data/site.js"></script>
   <script src="script.js"></script>
-  <script src="https://identity.netlify.com/v1/netlify-identity-widget.js"></script>
-  <script>
-    if (window.netlifyIdentity) {
-      window.netlifyIdentity.on("init", function(user) {
-        if (!user) {
-          window.netlifyIdentity.on("login", function() {
-            document.location.href = "/admin/";
-          });
-        }
-      });
-    }
-  </script>
 </body>
 </html>
 
