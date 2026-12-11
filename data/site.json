@@ -49,62 +49,68 @@
     "tombolKeduaLink": "#tentang",
     "stats": [
       {
-        "angka": 4,
-        "label": "Fokus Riset"
+        "angka": 13,
+        "label": "Inovasi Daerah"
       },
       {
-        "angka": 12,
-        "label": "Program Aktif"
+        "angka": 8,
+        "label": "Dokumen Riset Daerah"
       },
       {
-        "angka": 25,
+        "angka": 5,
         "label": "Mitra Kolaborasi"
       }
     ],
     "kartuJudul": "Skor Indeks Inovasi Daerah",
     "kartuLabel": "Skor Indeks Inovasi Daerah",
-    "kartuBadge": "Meningkat",
+    "kartuBadge": "Innovative Government Award",
     "kartuBars": [
       {
         "tahun": "2022",
-        "tinggi": "42%",
-        "nilai": "42",
+        "tinggi": "31.52",
+        "nilai": "31.52",
         "aktif": false
       },
       {
         "tahun": "2023",
-        "tinggi": "58%",
-        "nilai": "58",
+        "tinggi": "34.54",
+        "nilai": "34.54",
         "aktif": false
       },
       {
         "tahun": "2024",
-        "tinggi": "71%",
-        "nilai": "71",
-        "aktif": false
+        "tinggi": "36.73",
+        "nilai": "36.73",
+        "aktif": true
       },
       {
         "tahun": "2025",
-        "tinggi": "86%",
-        "nilai": "86",
-        "aktif": true
+        "tinggi": "11.90",
+        "nilai": "11.90",
+        "aktif": false
+      },
+      {
+        "tahun": "2026",
+        "tinggi": "34.83",
+        "nilai": "34.83",
+        "aktif": false
       }
     ],
     "kartuPoin": [
       {
-        "judul": "Riset Terapan",
-        "sub": "Berbasis kebutuhan daerah"
+        "judul": "Total Inovasi 2026",
+        "sub": "13 Inovasi"
       },
       {
-        "judul": "Inovasi Pelayanan",
-        "sub": "Lebih cepat & transparan"
+        "judul": "Indeks Inovasi Daerah 2026",
+        "sub": "34.83"
       },
       {
-        "judul": "Kolaborasi Pentahelix",
-        "sub": "Sinergi lintas sektor"
+        "judul": "Indeks Rata-rata Kabupaten 2026",
+        "sub": "53.86"
       }
     ],
-    "catatanMengambang": "Inovasi untuk masyarakat",
+    "catatanMengambang": "BSKDN - KEMENDAGRI",
     "scrollText": "Gulir"
   },
   "tentang": {
