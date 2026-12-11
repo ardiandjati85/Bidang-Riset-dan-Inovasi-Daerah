@@ -2,8 +2,6 @@ backend:
   name: github
   repo: ardiandjati85/Bidang-Riset-dan-Inovasi-Daerah
   branch: main
-  base_url: https://risda-cms-oauth.ardiandjati85.workers.dev
-  auth_endpoint: auth
 
 # Publikasi media (gambar/dokumen) lewat admin
 media_folder: "assets/uploads"
