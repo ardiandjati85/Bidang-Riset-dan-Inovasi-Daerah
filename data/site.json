@@ -115,7 +115,7 @@
   },
   "tentang": {
     "eyebrow": "Tentang Bidang",
-    "judul": "Riset yang terarah,\ninnovasi yang berdampak.",
+    "judul": "Riset yang terarah,\nInovasi yang berdampak",
     "paragraf1": "Bidang Riset dan Inovasi Daerah berperan sebagai penggerak penelitian dan pengembangan untuk mendukung pengambilan kebijakan berbasis bukti serta lahirnya inovasi pelayanan publik.",
     "paragraf2": "Kami menjembatani kebutuhan daerah dengan solusi berbasis ilmu pengetahuan, teknologi, dan kolaborasi lintas sektor agar pembangunan daerah berjalan lebih efektif, inklusif, dan berkelanjutan.",
     "badgeAngka": "Litbang",
@@ -211,10 +211,10 @@
         "dokumen": [],
         "inovasiOpd": [
           {
-            "namaInovasi": "Contoh Inovasi OPD (silakan ganti)",
-            "opd": "Nama OPD",
-            "tahun": "2026",
-            "ringkasan": "Deskripsi singkat inovasi.",
+            "namaInovasi": "Realokasi, Optimalisasi, dan Distribusi Aset Kendaraan Pemda (RODA PEMDA)",
+            "opd": "Badan Pengelola Keuangan dan Aset Daerah",
+            "tahun": "2025",
+            "ringkasan": "Memulihkan aset daerah yang hilang atau dikuasai pihak lain, menertibkan administrasi KIB,\nserta mengoptimalkan distribusi kendaraan operasional tanpa beban pengadaan baru.",
             "indikator": [
               {
                 "nama": "Regulasi Inovasi Daerah",
