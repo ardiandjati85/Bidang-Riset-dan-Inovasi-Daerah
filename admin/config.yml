@@ -208,14 +208,8 @@ collections:
                 fields:
                   - { label: "Judul", name: "judul", widget: "string" }
                   - { label: "Deskripsi", name: "deskripsi", widget: "text" }
-                  - { label: "Catatan Akses PIC OPD", name: "catatanAkses", widget: "text" }
-                  - { label: "Label Nama PIC", name: "formNamaLabel", widget: "string" }
-                  - { label: "Label Nama OPD", name: "formOpdLabel", widget: "string" }
-                  - { label: "Label Email PIC", name: "formEmailLabel", widget: "string" }
-                  - { label: "Label No HP", name: "formHpLabel", widget: "string" }
-                  - { label: "Label Nama Inovasi", name: "formNamaInovasiLabel", widget: "string" }
-                  - { label: "Label Deskripsi Inovasi", name: "formDeskripsiLabel", widget: "string" }
-                  - { label: "Teks Tombol Kirim", name: "formTombol", widget: "string" }
+                  - { label: "Catatan Akses / Petunjuk", name: "catatanAkses", widget: "text" }
+                  - { label: "Link Google Form Lomba", name: "formUrl", widget: "string", required: false, hint: "Tempel link Google Form (https://docs.google.com/forms/...)" }
                   - label: "Daftar Indikator (a-u)"
                     name: "indikator"
                     widget: "list"
