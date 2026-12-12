@@ -373,12 +373,14 @@
     const indikator = Array.isArray(lomba.indikator) ? lomba.indikator : [];
     setHTML('lombaIndikatorList', indikator.map((ind, i) => {
       const code = String(ind.kode || String.fromCharCode(97 + i)).toLowerCase();
+      const deskripsi = ind.deskripsi ? `<p class="indikator-form-desc">${esc(ind.deskripsi)}</p>` : '';
       return `
         <div class="indikator-form-item">
           <div class="indikator-form-label">
             <span class="indikator-form-code">${esc(code)}.</span>
             <span>${esc(ind.nama || '')}</span>
           </div>
+          ${deskripsi}
           <p class="indikator-form-hint">Siapkan dokumen pendukung (PDF/JPG/PNG) untuk diunggah di Google Form.</p>
         </div>`;
     }).join(''));
