@@ -358,87 +358,108 @@
       "indikator": [
         {
           "kode": "a",
-          "nama": "Regulasi Inovasi Daerah"
+          "nama": "Regulasi Inovasi Daerah",
+          "deskripsi": "Regulasi yang menetapkan nama-nama inovasi daerah yang menjadi landasan operasional penerapan Inovasi Daerah, bisa berupa : \n1. Peraturan Daerah\n2. Peraturan Kepala Daerah\n3. SK Kepala Daerah atau Keputusan yang ditandatangani oleh Kepala Perangkat Daerah atas nama Kepala Daerah"
         },
         {
           "kode": "b",
-          "nama": "Ketersediaan SDM dan Peran SDM terhadap Inovasi Daerah"
+          "nama": "Ketersediaan SDM dan Peran SDM terhadap Inovasi Daerah",
+          "deskripsi": "Jumlah SDM yang mengelola suatu inovasi daerah dan peran masing-masing dalam inovasi.\n\nPembobotan :\n1. Lebih dari 30 SDM\n2. 11-30 SDM\n3. 1-10 SDM\nPilih jumlah SDM yang mengelola inovasi daerah atau jumlah tim efektif yang dibentuk untuk menangani suatu inovasi dan Tambahkan peran masing-masing personil dalam inovasi (T-2,T-1, T-0)\n\nDibuktikan dengan SK yang ditetapkan oleh Kepala Daerah atau Surat Penugasan/ Surat Perintah yang telah disahkan/ditandatangani baik elektronik maupun ttd basah (pdf).  \nApabila dokumen T-2 dan T-1 belum memuat peran masing-masing SDM, maka dapat melampirkan tambahan Surat Keputusan atau Surat Penugasan yang mencantumkan peran masing-masing SDM dan dikeluarkan pada tahun T-0."
         },
         {
           "kode": "c",
-          "nama": "Dukungan Anggaran"
+          "nama": "Dukungan Anggaran",
+          "deskripsi": "Anggaran inovasi daerah dalam APBD dengan tahapan penerapan (penyediaan sarana prasarana, sumber daya manusia dan layanan, bimtek, urusan jenis layanan). Penerapan inovasi yang dilakukan sudah menjadi bagian dari kegiatan yang mendapatkan alokasi anggaran.\n\nPembobotan :\n1. Anggaran dialokasikan pada kegiatan penerapan inovasi di T-0, T-1 dan T-2\n2. Anggaran dialokasikan pada kegiatan penerapan inovasi pada dua tahun berturut-turut (T-1 dan T-0 atau T-1 dan T-2)\n3. Anggaran dialokasikan pada kegiatanpenerapan inovasi pada salah satutahun anggaran (T-2/T-1/T-0)\n\nDibuktikan dengan dokumen anggaran yang memuat program dan kegiatan inovasi daerah sesuai dengan tahun anggaran (DPA, RAB, dsb) (pdf)"
         },
         {
           "kode": "d",
-          "nama": "Alat Kerja"
+          "nama": "Alat Kerja",
+          "deskripsi": "Alat kerja yang digunakan dalam pelaksanaan inovasi yang mudah diakses oleh pengguna misalnya pemanfaatan platform digital untuk media sosialisasi, pemberian layanan inovasi, dan perolehan data/informasi dan lain-lain.\n\nPembobotan :\n1. Pelaksanaan kerja sudah didukung sistem informasi online/daring/Artificial Intelligence\nContoh : pemanfaatan platform media sosial, AI, IoT, superapp, dll.\n2. Pelaksanaan kerja didukung dengan perangkat elektronik\nContoh : mesin edc, telp.\n3. Pelaksanaan kerja secara manual/non elektronik\nContoh : tatap muka/jemput bola/noken.\n\nDibuktikan dengan foto kegiatan/gambar screenshot layar (pdf/jpeg/jpg/png)"
         },
         {
           "kode": "e",
-          "nama": "Bimtek Inovasi"
+          "nama": "Bimtek Inovasi",
+          "deskripsi": "Peningkatan kapasitas dan kompetensi pelaksana inovasi daerah baik sebagai penyedia atau penerima bimtek.\n\nPembobotan :\n1. Dalam 3 tahun (T-2,T-1,T-0) terakhir pernah 3 kali atau lebih bimtek (bimtek/training/TOT)\n2. Dalam 3 tahun (T-2,T-1,T-0) terakhir pernah 2 kali bimtek (bimtek/training/TOT)\n3. Dalam 3 tahun (T-2,T-1,T-0) terakhir pernah 1 kali bimtek (bimtek/training/TOT)\n\nDibuktikan dengan SK Kegiatan/Surat Tugas/Undangan yang disertai dengan Daftar Hadir dan Sertifikat pada kegiatan bimtek atau kegiatan transfer pengetahuan (pdf)."
         },
         {
           "kode": "f",
-          "nama": "Program dan Kegiatan Inovasi Perangkat Daerah dalam RKPD"
+          "nama": "Program dan Kegiatan Inovasi Perangkat Daerah dalam RKPD",
+          "deskripsi": "Inovasi Perangkat Daerah telah dituangkan dalam program pembangunan daerah.\n\nPembobotan :\n1. Pemerintah daerah sudah menuangkan program inovasi daerah dalam RKPD T-1, T-2 dan T0 (T0 adalah tahun berjalan)\n2. Pemerintah daerah sudah menuangkan program inovasi daerah dalam RKPD T-1 dan T-2\n3. Pemerintah daerah sudah menuangkan program inovasi daerah dalam RKPD T-1 atau T-2\n\nDibuktikan dengan bab, bagian, dan halaman dokumen RKPD yang memuat program dan kegiatan inovasi daerah (pdf).\nDokumen dapat menyesuaikan dengan unit organisasi misal :\n- Sekolah dapat menggunakan RKAS (Rencana Kegiatan dan Anggaran Sekolah)\n- BLUD dapat menggunakan RBA (Rencana Bisnis dan Anggaran)\n- Puskesmas dapat menggunakan RUK (Rencana Usulan Kegiatan) atau RPK (Rencana Pelaksanaan Kegiatan) atau RBA (Rencana Bisnis dan Anggaran)\n- BUMD/BUMDes dapat menggunakan RKA (Rencana Kerja dan Anggaran)\nDokumen dapat menyesuaikan dengan unit organisasi misal :\n• Sekolah dapat menggunakan RKAS (Rencana Kegiatan dan Anggaran Sekolah)\n• BLUD dapat menggunakan RBA (Rencana Bisnis dan Anggaran)\n• Puskesmas dapat menggunakan RUK (Rencana Usulan Kegiatan) atau RPK (Rencana Pelaksanaan Kegiatan) atau RBA (Rencana Bisnis dan Anggaran)\n• BUMD/BUMDes dapat menggunakan RKA (Rencana Kerja dan Anggaran)"
         },
         {
           "kode": "g",
-          "nama": "Keterlibatan Aktor Inovasi"
+          "nama": "Keterlibatan Aktor Inovasi",
+          "deskripsi": "Keikutsertaan unsur stakeholder dalam pelaksanaan inovasi daerah.\n\nPembobotan :\n1. Inovasi melibatkan lebih dari 5 aktor\n2. Inovasi melibatkan 4 aktor\n3. Inovasi melibatkan 3 aktor (Termasuk pelaksana)\nUnsur Stakeholder meliputi:\n1. Pemerintah\n2. Pelaku Bisnis\n3. Komunitas\n4. Akademisi\n5. Media Massa, dsb\n\nDokumen dapat berupa SK, Dokumen Kerjasama, Dokumen Hibah, CSR, Publikasi Berita Media, terkhusus aktor masyarakat dapat berbentuk FGD/Rembug Warga/Musrenbang/Sarasehan/Noken/dll (Undangan /Foto kegiatan)."
         },
         {
           "kode": "h",
-          "nama": "Pelaksana Inovasi Daerah"
+          "nama": "Pelaksana Inovasi Daerah",
+          "deskripsi": "Penetapan tim pelaksana inovasi daerah.\n\nPembobotan :\n1. Ada pelaksana dan ditetapkan dengan SK/Surat Penugasan/Surat Perintah Kepala Daerah dan/atau SK Kepala Perangkat Daerah atas nama Kepala Daerah\n2. Ada pelaksana dan ditetapkan dengan Surat Penugasan atau Surat Perintah Kepala Perangkat Daerah atau yang setara\n3. Ada pelaksana namun tidak ditetapkan  dengan Surat Penugasan Kepala Perangkat Daerah atau SK Kepala Daerah"
         },
         {
           "kode": "i",
-          "nama": "Jejaring Inovasi"
+          "nama": "Jejaring Inovasi",
+          "deskripsi": "Jumlah Perangkat Daerah yang terlibat dalam penerapan inovasi (dalam 2 tahun terakhir)\n\nPembobotan :\n1. Inovasi melibatkan 5 atau lebih Perangkat Daerah\n2. Inovasi melibatkan 3-4 Perangkat Daerah\n3. Inovasi melibatkan 2 Perangkat Daerah\n\nDibuktikan dengan Surat Keputusan/Surat Penugasan/Surat Perintah dari Kepala Daerah atau Surat Penugasan/Surat Perintah dari Kepala Perangkat Daerah (pdf)."
         },
         {
           "kode": "j",
-          "nama": "Sosialisasi Inovasi Daerah"
+          "nama": "Sosialisasi Inovasi Daerah",
+          "deskripsi": "Penyebarluasan informasi dan/atau advokasi kebijakan inovasi daerah (Dokumen T-0 diperkenankan)\n\nPembobotan :\n1. Media Berita (Bukan milik pemerintah daerah)\n2. Konten melalui Media Sosial atau pemberitaan yang dikeluarkan oleh pemda\n3. Foto sosialisasi yang berlatar belakang spanduk kegiatan (luring/daring) atau kegiatan sosialisasi melalui pamflet, banner, baliho, pameran, dsb.\n\nDibuktikan dengan dokumentasi dan publikasi (foto kegiatan/seminar/display pameran inovasi atau screenshot konten pada media sosial/website atau pemberitaan media massa cetak/elektronik) atau kegiatan sosialisasi melalui pamflet, banner, baliho, videotron, pameran (jpeg/jpg/png)."
         },
         {
           "kode": "k",
-          "nama": "Pedoman Teknis"
+          "nama": "Pedoman Teknis",
+          "deskripsi": "Ketentuan dasar penggunaan inovasi daerah berupa buku petunjuk/manual book.\n\nPembobotan :\n1. Telah terdapat Pedoman teknis berupa buku yang dapat diakses secara online atau berupa video tutorial\n2. Telah terdapat Pedoman teknis berupa buku dalam bentuk elektronik\n3. Telah terdapat Pedoman teknis berupa buku manual\n\nDibuktikan dengan dokumen manual book/buku petunjuk elektronik (pdf) atau screenshot penggunaan inovasi daerah dan disertai dengan link akses pedoman teknis tersebut (jpg/jpeg/png)."
         },
         {
           "kode": "l",
-          "nama": "Kemudahan Informasi Layanan"
+          "nama": "Kemudahan Informasi Layanan",
+          "deskripsi": "Kemudahan mendapatkan informasi layanan, melalui metode sebagai berikut :\n1. Manual, seperti: tatap muka/jemput bola/noken/unit pelayanan\nadministrasi\n2. Hotline, seperti: layanan email/telp\n3. Media Sosial, seperti: instagram/facebook/whatsapp, dsb\n4. Layanan Online, melalui website/web-aplikasi/aplikasi mobile (android atau ios)\n\nPembobotan :\n1. Informasi layanan diperoleh melalui 3 atau lebih metode\nContoh: layanan perbankan dilakukan melalui tatap muka/ langsung, call center dan digital banking (internet banking, phone banking, sms banking, mobile banking) yang mengakomodir berbagai segmentasi pengguna.\n2. Informasi layanan diperoleh melalui 2 dari 4metode\n3. Informasi layanan diperoleh melalui 1 dari 4 metode\n\nDibuktikan dengan screenshot pada masing-masing metode dan dilampirkan secara terpisah (jpeg/jpg/png)"
         },
         {
           "kode": "m",
-          "nama": "Kemudahan Proses Inovasi yang Dihasilkan"
+          "nama": "Kemudahan Proses Inovasi yang Dihasilkan",
+          "deskripsi": "Indikator ini ditujukan untuk mengukur kecepatan layanan inovasi yang diperoleh oleh pengguna.\n\nPembobotan :\n1. Hasil inovasi diperoleh dalam waktu 1 hari\n2. Hasil inovasi diperoleh dalam waktu 2-5 hari\n3. Hasil inovasi diperoleh dalam waktu 6 hari atau lebih\n\nDibuktikan dengan SOP atau alur pelaksanaan tiap inovasi daerah memuat durasi waktu layanan per tahapan yang masih berlaku (Hari Kalender) dan dokumen yang disahkan oleh pejabat atau pihak yang berwenang (pdf)."
         },
         {
           "kode": "n",
-          "nama": "Penyelesaian Layanan Pengaduan"
+          "nama": "Penyelesaian Layanan Pengaduan",
+          "deskripsi": "Rasio pengaduan yang tertangani dalam tahun terakhir, meliputi keluhan, kritik konstruktif, saran, dan pengaduan lainnya terkait layanan inovasi.\n\nPembobotan :\n1. ≥ 91%\n2. 51% s.d. 90%\n3. ≤ 50% atau Tidak ada pengaduan\n\nPilih rentang rasio penyelesaian pengaduan dalam 2 (dua) tahun terakhir.\nDibuktikan dengan dokumen yang memuat rekapitulasi pengaduan yang masuk dan tertangani dan dilengkapi dengan persentase rasio pengaduannya (pdf, jpg, jpeg, png)."
         },
         {
           "kode": "o",
-          "nama": "Layanan Terintegrasi"
+          "nama": "Layanan Terintegrasi",
+          "deskripsi": "Inovasi dibangun secara terpadu dengan mengedepankan prinsip integrasi dan interoperabilitas layanan. Prinsip integrasi\nbermaksud menggabungkan beberapa layanan terpisah kedalam satu platform atau dalam satu siklus berkelanjutan, sedangkan\ninteroperabilitas bermakna menghubungkan data antar layanan.\n\nSUB INDIKATOR DIGITAL : Dibuktikan dengan screenshot web aplikasi/aplikasi mobile/superApps layanan inovasi pada bagian beranda/halaman depan dan bagian proses layanan atau layanan lainnya yang terintegrasi (jpg/jpeg/png).\nContoh : Tergabung dalam superApps layanan publik\n\nSUB INDIKATOR NON DIGITAL : Dibuktikan dengan  dokumen/foto kegiatan yang menggambarkan integrasi layanan.\nContoh: Inovasi yang mendukung pelaksanaan pelayanan/program kegiatan pada unit organisasi/urusan pemerintahan yang lain."
         },
         {
           "kode": "p",
-          "nama": "Replikasi"
+          "nama": "Replikasi",
+          "deskripsi": "Inovasi Daerah telah direplikasi oleh daerah lain.\n\nPembobotan :\n1. Pernah 3 Kali direplikasi di daerah lain yang berbeda\n2. Pernah 2 Kali direplikasi di daerah lain yang berbeda\n3. Pernah 1 Kali direplikasi di daerah lain\n\nDibuktikan dengan dokumen PKS/MoU/dokumenkorespondensi replikasi (dua arah baik permintaan dari pemerintah daerah yang akan mereplikasi dan pemda yang bersedia direplikasi) /surat pernyataan /surat keterangan yang mencantumkan nama inovasi yang direplikasi (pdf)."
         },
         {
           "kode": "q",
-          "nama": "Kecepatan Penciptaan Inovasi"
+          "nama": "Kecepatan Penciptaan Inovasi",
+          "deskripsi": "Satuan waktu yang digunakan untuk menciptakan inovasi daerah yang kompleks.\n\nPembobotan :\n1. Inovasi dapat diciptakan dalam waktu 1-4 bulan\n2. Inovasi dapat diciptakan dalam waktu 5-8 bulan\n3. Inovasi dapat diciptakan dalam waktu 9 bulan atau lebih\n\nDibuktikan dengan dokumen/laporan/proposal inovasi daerah/dokumen pengadaan/KAK/TOR/ yang memuat tahapan-tahapan proses dan timeline penciptaan inovasi daerah sejak inisiasi sampai dengan penetapan (pdf).\nJika merupakan inovasi yang dikembangkan dari inovasi yang pernah dilaporkan, maka dokumen juga memuat proses pengembangan yang dilakukan (perencanaan pengembangan s.d. pengembangan dilaksanakan)\nCatatan:\nApabila inovasi berasal dari diklat kepemimpinan nasional/administrator/pengawas/ teknis/ latsar maka dapat dilampirkan laporan aksi perubahan/proyek perubahan/ rencana aktualisasi."
         },
         {
           "kode": "r",
-          "nama": "Kemanfaatan Inovasi"
+          "nama": "Kemanfaatan Inovasi",
+          "deskripsi": "Kemanfaatan inovasi yang diukur berdasarkan satuan ukur yang sesuai target inovasi yang dipilih (pilih salah satu) :\na. Satuan orang (pegawai, peserta didik, pasien, dsb) (harus dilengkapi bukti lampiran TTD penerima manfaat)\nb. Satuan unit (opd/uptd/desa/rt/rw/kampung/KK/ organisasi, dsb)\nc. Satuan biaya (rupiah)\nd. Satuan pendapatan (rupiah)\ne. Satuan hasil produk/satuan penjualan\nf. Dampak atau perubahan yang terukur melalui tren capaian yang positif dalam rentang waktu tertentu, sesuai dengan proses dan tahapan implementasi inovasi daerah yang dilaporkan\n\nBukti Dukung disesuaikan dengan satuan kemanfaatan yang telah dipilih."
         },
         {
           "kode": "s",
-          "nama": "Monitoring dan Evaluasi Inovasi Daerah"
+          "nama": "Monitoring dan Evaluasi Inovasi Daerah",
+          "deskripsi": "Kepuasan pelaksanaan penggunaan inovasi daerah.\n\nPembobotan :\n1. Hasil laporan monev eksternal berdasarkanhasil penelitian/kajian/analisis\n2. Laporan hasil pengukuran kepuasaan pengguna dari evaluasi Survei Kepuasan Masyarakat\n3. Hasil laporan monev internal pemerintah daerah\n\nDibuktikan dengan screenshot testimoni pengguna (jpeg/jpg/png) atau laporan survei kepuasan masyarakat/laporan hasil penelitian (pdf)."
         },
         {
           "kode": "t",
-          "nama": "Video Inovasi Daerah"
+          "nama": "Video Inovasi Daerah",
+          "deskripsi": "Video inovasi daerah dapat dibuktikan dengan video penerapan inovasi daerah.\n\nPembobotan :\n1. Memenuhi 5 unsur substansi\n2. Memenuhi 3 atau 4 unsur substansi\n3. Memenuhi 1 atau 2 unsur substansi\n\nUnsur Video Inovasi Daerah meliputi:\n1. Latar Belakang Inovasi;\n2. Penjaringan Ide Inovasi;\n3. Pemilihan Ide;\n4. Manfaat;dan\n5. Dampak"
         },
         {
           "kode": "u",
-          "nama": "Jumlah Inovasi Daerah"
+          "nama": "Jumlah Inovasi Daerah yang Dilaporkan",
+          "deskripsi": "Jumlah Inovasi yang dilaporkan\nDisesuaikan dan dinaikan persentasenya terhadap Indeks Inovasi Daerah (dihitung menurut jumlah inovasi yang dilaporkan dengan\nbatasan 200 inovasi, skor maksimum setelah dikali bobot adalah 76, apabila pemda melaporkan ≥ 200 Inovasi maka akan dinilai dengan skot maksimal)\n\nIndikator ini akan terinput secara otomatis oleh sistem setelah Inovasi Daerah dikirimkan ke Kemendagri"
         }
       ],
       "formDeskripsiLabel": "Deskripsi Singkat Inovasi",
