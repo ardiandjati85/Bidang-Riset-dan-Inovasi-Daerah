@@ -211,6 +211,7 @@ collections:
                     fields:
                       - { label: "Kode (a,b,c,...)", name: "kode", widget: "string" }
                       - { label: "Nama Indikator", name: "nama", widget: "string" }
+                      - { label: "Deskripsi", name: "deskripsi", widget: "text", required: false }
 
           - label: "Kutipan"
             name: "kutipan"
