@@ -245,7 +245,7 @@ input, textarea {
 .header-banner[hidden] { display: none !important; }
 .header-banner-img {
   width: 100%;
-  height: clamp(120px, 14.5vw, 280px);
+  height: clamp(64px, 7vw, 140px);
   object-fit: cover;
   object-position: center center;
   display: block;
@@ -404,8 +404,8 @@ input, textarea {
     linear-gradient(180deg, #f3f9fb 0%, #eef5f8 55%, #f7fafc 100%);
   overflow: hidden;
 }
-body.has-header-banner .hero { padding-top: calc(128px + clamp(120px, 14.5vw, 280px)); }
-body.has-header-banner .hero-inner { min-height: calc(100vh - (128px + clamp(120px, 14.5vw, 280px))); }
+body.has-header-banner .hero { padding-top: calc(128px + clamp(64px, 7vw, 140px)); }
+body.has-header-banner .hero-inner { min-height: calc(100vh - (128px + clamp(64px, 7vw, 140px))); }
 
 .hero-bg {
   position: absolute;
@@ -1444,13 +1444,13 @@ body.has-header-banner .hero-inner { min-height: calc(100vh - (128px + clamp(120
     padding-bottom: 28px;
   }
   body.has-header-banner .hero {
-    padding-top: calc(112px + clamp(110px, 28vw, 180px));
+    padding-top: calc(112px + clamp(56px, 13vw, 96px));
   }
   body.has-header-banner .hero-inner {
     min-height: auto;
   }
   .header-banner-img {
-    height: clamp(110px, 28vw, 180px);
+    height: clamp(56px, 13vw, 96px);
   }
 
   .hero-title {
