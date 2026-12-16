@@ -7,12 +7,18 @@ window.SITE_DATA = {
                   "instansi":  "BAPPERIDA KABUPATEN BURU",
                   "nama":  "Riset \u0026 Inovasi Daerah",
                   "logo":  "assets/logo-kabupaten-buru.png",
-                  "logoAlt":  "Lambang Kabupaten Buru"
+                  "logoAlt":  "Lambang Kabupaten Buru",
+                  "headerImage":  "",
+                  "headerImageAlt":  "Gambar header"
               },
     "navigasi":  [
                      {
                          "label":  "Beranda",
                          "href":  "#beranda"
+                     },
+                     {
+                         "label":  "Berita Umum",
+                         "href":  "#berita-umum"
                      },
                      {
                          "label":  "Tentang",
@@ -387,5 +393,19 @@ window.SITE_DATA = {
                    "nama":  "Bidang Riset dan Inovasi Daerah",
                    "tagline":  "Mendorong riset, mewujudkan inovasi untuk daerah.",
                    "copyright":  "Bidang Riset dan Inovasi Daerah. Semua hak dilindungi."
-               }
+               },
+    "beritaUmum":  {
+                       "eyebrow":  "Informasi Terkini",
+                       "judul":  "Berita Umum",
+                       "deskripsi":  "Informasi dan berita terbaru seputar kegiatan Bapperida dan pembangunan daerah.",
+                       "items":  [
+                                     {
+                                         "judul":  "Contoh Berita Umum",
+                                         "tanggal":  "2026-12-12",
+                                         "ringkasan":  "Ini contoh berita umum. Silakan tambah, ubah, atau hapus melalui panel admin.",
+                                         "isi":  "Isi berita umum dapat dikelola melalui panel admin.",
+                                         "gambar":  ""
+                                     }
+                                 ]
+                   }
 };
