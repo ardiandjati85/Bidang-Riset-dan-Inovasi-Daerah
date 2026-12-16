@@ -39,6 +39,8 @@ collections:
               - { label: "Nama Bidang (bawah)", name: "nama", widget: "string" }
               - { label: "Logo (path/URL)", name: "logo", widget: "image" }
               - { label: "Teks Alt Logo", name: "logoAlt", widget: "string" }
+              - { label: "Gambar Header (banner atas, opsional)", name: "headerImage", widget: "image", required: false }
+              - { label: "Teks Alt Gambar Header", name: "headerImageAlt", widget: "string", required: false }
 
           - label: "Navigasi Menu"
             name: "navigasi"
@@ -47,6 +49,24 @@ collections:
             fields:
               - { label: "Label", name: "label", widget: "string" }
               - { label: "Link (href)", name: "href", widget: "string" }
+
+          - label: "Berita Umum"
+            name: "beritaUmum"
+            widget: "object"
+            fields:
+              - { label: "Eyebrow", name: "eyebrow", widget: "string", required: false }
+              - { label: "Judul", name: "judul", widget: "string" }
+              - { label: "Deskripsi", name: "deskripsi", widget: "text", required: false }
+              - label: "Daftar Berita"
+                name: "items"
+                widget: "list"
+                summary: "{{fields.tanggal}} - {{fields.judul}}"
+                fields:
+                  - { label: "Judul", name: "judul", widget: "string" }
+                  - { label: "Tanggal", name: "tanggal", widget: "datetime", format: "YYYY-MM-DD", date_format: "DD MMMM YYYY", time_format: false }
+                  - { label: "Ringkasan", name: "ringkasan", widget: "text", required: false }
+                  - { label: "Isi Berita", name: "isi", widget: "text", required: false }
+                  - { label: "Gambar", name: "gambar", widget: "image", required: false }
 
           - label: "Beranda (Hero)"
             name: "hero"
