@@ -100,6 +100,23 @@
       if (brand.logo) brandLogo.setAttribute('src', brand.logo);
       if (brand.logoAlt) brandLogo.setAttribute('alt', brand.logoAlt);
     }
+    const headerBannerWrap = $('headerBannerWrap');
+    const headerBanner = $('headerBanner');
+    if (headerBannerWrap && headerBanner) {
+      const banner = safeUrl(brand.headerImage);
+      if (banner) {
+        headerBanner.onerror = () => { headerBannerWrap.hidden = true; document.body.classList.remove('has-header-banner'); };
+        headerBanner.src = banner;
+        headerBanner.alt = brand.headerImageAlt || brand.nama || 'Gambar header';
+        headerBannerWrap.hidden = false;
+        document.body.classList.add('has-header-banner');
+      } else {
+        headerBanner.onerror = null;
+        headerBanner.removeAttribute('src');
+        headerBannerWrap.hidden = true;
+        document.body.classList.remove('has-header-banner');
+      }
+    }
 
     // Nav
     const nav = Array.isArray(data.navigasi) ? data.navigasi : [];
@@ -172,6 +189,29 @@
 
     setText('heroCatatan', hero.catatanMengambang || '');
     setText('heroScrollText', hero.scrollText || 'Gulir');
+
+    // Berita Umum
+    const beritaUmum = data.beritaUmum || {};
+    setText('beritaUmumEyebrow', beritaUmum.eyebrow || 'Informasi Terkini');
+    setText('beritaUmumJudul', beritaUmum.judul || 'Berita Umum');
+    setText('beritaUmumDeskripsi', beritaUmum.deskripsi || '');
+    const beritaUmumItems = Array.isArray(beritaUmum.items) ? beritaUmum.items : [];
+    setHTML('beritaUmumList', beritaUmumItems.map((b) => {
+      const img = safeUrl(b.gambar);
+      const cover = img
+        ? `<div class="berita-cover"><img src="${esc(img)}" alt="${esc(b.judul || 'Gambar berita')}" loading="lazy"></div>`
+        : `<div class="berita-cover berita-cover-fallback" aria-hidden="true"><svg width="28" height="28" viewBox="0 0 24 24" fill="none"><path d="M4 5h16v14H4V5z" stroke="currentColor" stroke-width="1.6"/><path d="M8 10h8M8 14h5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></div>`;
+      return `
+        <article class="berita-card">
+          ${cover}
+          <div class="berita-body">
+            <p class="berita-date">${esc(formatDate(b.tanggal))}</p>
+            <h4 class="berita-title">${esc(b.judul || '')}</h4>
+            <p class="berita-excerpt">${esc(b.ringkasan || '')}</p>
+            ${b.isi ? `<details class="berita-detail"><summary>Baca selengkapnya</summary><div class="berita-content">${nl2br(b.isi)}</div></details>` : ''}
+          </div>
+        </article>`;
+    }).join('') || '<p class="empty-note">Belum ada berita umum. Silakan tambahkan melalui panel admin.</p>');
 
     // Tentang
     const tentang = data.tentang || {};
@@ -528,7 +568,8 @@ const navbar = $('navbar');
         .map((id) => document.getElementById(id))
         .filter((el) => el instanceof HTMLElement);
       if (!sections.length) return;
-      const offset = 120;
+      const navH = navbar ? navbar.getBoundingClientRect().height : 0;
+      const offset = Math.max(120, navH + 20);
       let currentId = sections[0].id;
       sections.forEach((section) => {
         const rect = section.getBoundingClientRect();
