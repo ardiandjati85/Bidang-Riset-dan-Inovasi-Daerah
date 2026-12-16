@@ -7,7 +7,9 @@
     "instansi": "BAPPERIDA KABUPATEN BURU",
     "nama": "Riset & Inovasi Daerah",
     "logo": "assets/logo-kabupaten-buru.png",
-    "logoAlt": "Lambang Kabupaten Buru"
+    "logoAlt": "Lambang Kabupaten Buru",
+    "headerImage": "/assets/uploads/Coastal Bay Monument Infographic.png",
+    "headerImageAlt": ""
   },
   "navigasi": [
     {
@@ -35,6 +37,20 @@
       "href": "#kontak"
     }
   ],
+  "beritaUmum": {
+    "eyebrow": "BAPPERIDA",
+    "judul": "RISDA",
+    "deskripsi": " BERITA UMUM",
+    "items": [
+      {
+        "judul": "01",
+        "tanggal": "2026-12-16",
+        "ringkasan": "",
+        "isi": "",
+        "gambar": ""
+      }
+    ]
+  },
   "hero": {
     "eyebrow": "Bidang Riset dan Inovasi Daerah",
     "judulBaris1": "Mendorong",
