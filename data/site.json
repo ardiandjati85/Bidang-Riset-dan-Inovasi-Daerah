@@ -160,30 +160,45 @@
       {
         "nama": "Karim Latuconsina, SE, MM",
         "jabatan": "Kepala Bidang Riset dan Inovasi Daerah",
+        "pendidikan": "",
+        "email": "",
+        "alamat": "",
         "kontak": "081295754448",
         "foto": "/assets/uploads/K Latuconsina.png"
       },
       {
         "nama": "Ardian Jati, S.IP",
         "jabatan": "Perencana Ahli Pertama",
+        "pendidikan": "S-1",
+        "email": "ardiandjati85@gmail.com",
+        "alamat": "Jalan Pendopo Wakil Bupati Buru, Namlea",
         "kontak": "082381383068",
         "foto": "/assets/uploads/A Jati.png"
       },
       {
         "nama": "Ummi Athiyah Sangadji, SE",
         "jabatan": "Pelaksana Inovasi Daerah",
+        "pendidikan": "",
+        "email": "",
+        "alamat": "",
         "kontak": "085212260770",
         "foto": "/assets/uploads/UM Sangadji.png"
       },
       {
         "nama": "Yahya Wijaya",
         "jabatan": "Riset dan Pengembangan Daerah",
+        "pendidikan": "",
+        "email": "",
+        "alamat": "",
         "kontak": "082197956531",
         "foto": "/assets/uploads/Y Wijaya.png"
       },
       {
         "nama": "Camelia Inda Tasijawa",
         "jabatan": "Riset dan Pengembangan Daerah",
+        "pendidikan": "",
+        "email": "",
+        "alamat": "",
         "kontak": "082189590670",
         "foto": "/assets/uploads/CI Tasijawa.png"
       }
