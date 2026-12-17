@@ -162,12 +162,19 @@
       const h = esc(b.tinggi || '40%');
       const nilai = esc(b.nilai ?? b.tahun ?? '');
       const tahun = esc(b.tahun || '');
-                return `
+      const statusRaw = (b.status || '').toString().trim();
+      const status = (statusRaw === 'Inovatif' || statusRaw === 'Tidak Inovatif') ? statusRaw : '';
+      const statusClass = status === 'Inovatif' ? ' bar-status-inovatif' : (status === 'Tidak Inovatif' ? ' bar-status-tidak' : '');
+      const statusHTML = status ? `<span class="bar-status${statusClass}">${esc(status)}</span>` : '';
+      return `
         <div class="bar-wrap">
           <div class="bar-col">
             <div class="bar-area">
               <div class="bar${active}" style="--h:${h}">
-                <span class="bar-value">${nilai}</span>
+                <div class="bar-meta">
+                  ${statusHTML}
+                  <span class="bar-value">${nilai}</span>
+                </div>
               </div>
             </div>
             <span class="bar-year">${tahun}</span>
