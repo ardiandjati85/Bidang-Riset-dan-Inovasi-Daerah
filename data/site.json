@@ -89,30 +89,35 @@
         "tahun": "2022",
         "tinggi": "31.52%",
         "nilai": "31.52",
+        "status": "",
         "aktif": false
       },
       {
         "tahun": "2023",
         "tinggi": "34.54%",
         "nilai": "34.54",
+        "status": "",
         "aktif": false
       },
       {
         "tahun": "2024",
         "tinggi": "36.73%",
         "nilai": "36.73",
+        "status": "Inovatif",
         "aktif": true
       },
       {
         "tahun": "2025",
         "tinggi": "11.90%",
         "nilai": "11.90",
+        "status": "",
         "aktif": false
       },
       {
         "tahun": "2026",
         "tinggi": "34.83%",
         "nilai": "34.83",
+        "status": "",
         "aktif": false
       }
     ],
