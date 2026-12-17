@@ -11,6 +11,10 @@
     "headerImage": "/assets/uploads/header_riset_inovasi_buru_1920x140.png",
     "headerImageAlt": ""
   },
+  "tampilan": {
+    "backgroundStyle": "custom-image",
+    "backgroundImage": "/assets/uploads/Eco-Tech Landscape with Renewable Energy.png"
+  },
   "navigasi": [
     {
       "label": "Beranda",
