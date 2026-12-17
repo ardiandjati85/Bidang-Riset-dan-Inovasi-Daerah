@@ -1637,8 +1637,8 @@ body.has-header-banner .hero-inner { min-height: calc(100vh - (128px + clamp(64p
   align-items: flex-end;
   justify-content: space-between;
   gap: 14px;
-  height: 206px;
-  padding-top: 44px;
+  height: 236px;
+  padding-top: 72px;
   padding-bottom: 0;
 }
 .bar-wrap {
@@ -1677,21 +1677,25 @@ body.has-header-banner .hero-inner { min-height: calc(100vh - (128px + clamp(64p
 }
 .bar-meta {
   position: absolute;
-  top: -36px;
+  bottom: calc(100% + 10px);
   left: 50%;
   transform: translateX(-50%);
   display: flex;
   flex-direction: column;
   align-items: center;
-  gap: 4px;
+  gap: 5px;
   pointer-events: none;
+  width: max-content;
+  max-width: 96px;
+  text-align: center;
+  z-index: 2;
 }
 .bar-status {
-  display: inline-block;
-  padding: 2px 7px;
+  display: block;
+  padding: 3px 7px;
   font-size: 9px;
   font-weight: 800;
-  line-height: 1.2;
+  line-height: 1.1;
   letter-spacing: 0.01em;
   border-radius: 999px;
   white-space: nowrap;
@@ -1709,6 +1713,7 @@ body.has-header-banner .hero-inner { min-height: calc(100vh - (128px + clamp(64p
   border-color: #f2dfab;
 }
 .bar-value {
+  display: block;
   font-size: 11px;
   font-weight: 700;
   color: #1a6f60;
@@ -2216,7 +2221,9 @@ body.has-header-banner .hero-inner { min-height: calc(100vh - (128px + clamp(64p
   .personil-grid { grid-template-columns: 1fr; }
   .berita-grid { grid-template-columns: 1fr; }
   .lomba-form-wrap { padding: 20px; }
-  .bars { gap: 10px; height: 176px; }
+  .bars { gap: 10px; height: 218px; padding-top: 72px; }
+  .bar-meta { bottom: calc(100% + 6px); gap: 4px; max-width: 78px; }
+  .bar-status { font-size: 8px; padding: 2px 5px; }
   .bar-value { font-size: 10px; }
   .bar-year { font-size: 10px; }
 }
