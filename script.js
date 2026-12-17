@@ -482,6 +482,59 @@
     window.__SITE_CONTACT_EMAIL__ = kontak.email || '';
   }
 
+  function initReveal() {
+    const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    document.body.classList.add('has-reveal');
+    const selectors = [
+      '.hero-copy',
+      '.section-heading',
+      '.about-visual',
+      '.about-content',
+      '.about-point',
+      '.personil-card',
+      '.fokus-card',
+      '.program-card',
+      '.kedai-deskripsi-card',
+      '.kedai-tabs',
+      '.berita-card',
+      '.lomba-intro',
+      '.lomba-gate-card',
+      '.indikator-form-item',
+      '.kontak-info',
+      '.kontak-item',
+      '.kontak-card',
+      '.quote-band-inner'
+    ];
+    const els = Array.from(document.querySelectorAll(selectors.join(',')));
+    els.forEach((el, i) => {
+      el.classList.add('reveal');
+      // small stagger inside the same parent for nicer flow
+      const parent = el.parentElement;
+      if (parent) {
+        const sibs = Array.from(parent.children).filter((c) => c.matches && c.matches(selectors.join(',')));
+        const idx = Math.max(0, sibs.indexOf(el));
+        el.style.setProperty('--reveal-delay', ((idx % 6) * 70) + 'ms');
+      } else {
+        el.style.setProperty('--reveal-delay', ((i % 6) * 70) + 'ms');
+      }
+    });
+
+    const show = (el) => el.classList.add('is-visible');
+    if (reduce || !('IntersectionObserver' in window)) {
+      els.forEach(show);
+      return;
+    }
+    const io = new IntersectionObserver((entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          show(entry.target);
+          io.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+    els.forEach((el) => io.observe(el));
+  }
+
   // -----------------------------
   // Load data then init
   // -----------------------------
@@ -743,6 +796,7 @@ const navbar = $('navbar');
   // Boot
   loadData().then((data) => {
     if (data) render(data);
+    initReveal();
     initInteractions();
   });
 })();
