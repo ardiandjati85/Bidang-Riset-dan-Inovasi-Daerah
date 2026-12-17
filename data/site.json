@@ -12,7 +12,7 @@
     "headerImageAlt": ""
   },
   "tampilan": {
-    "backgroundStyle": "mesh-teal",
+    "backgroundStyle": "custom-image",
     "backgroundImage": "/assets/uploads/Eco-Tech Indonesia Landscape Wallpaper.png"
   },
   "navigasi": [
