@@ -156,6 +156,9 @@ collections:
                 fields:
                   - { label: "Nama", name: "nama", widget: "string" }
                   - { label: "Jabatan", name: "jabatan", widget: "string" }
+                  - { label: "Pendidikan Terakhir", name: "pendidikan", widget: "string", required: false }
+                  - { label: "Email", name: "email", widget: "string", required: false }
+                  - { label: "Alamat", name: "alamat", widget: "text", required: false }
                   - { label: "Kontak (HP/Email)", name: "kontak", widget: "string", required: false }
                   - { label: "Foto", name: "foto", widget: "image", required: false }
 
