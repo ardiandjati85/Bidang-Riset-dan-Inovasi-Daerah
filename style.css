@@ -49,7 +49,12 @@ body {
   font-size: 16px;
   line-height: 1.6;
   color: var(--ink);
-  background: var(--paper);
+  background-color: var(--paper);
+  background-image:
+    radial-gradient(ellipse 60% 45% at 85% 15%, rgba(43, 196, 173, 0.10), transparent 70%),
+    radial-gradient(ellipse 45% 35% at 10% 75%, rgba(47, 111, 214, 0.08), transparent 70%),
+    linear-gradient(180deg, #f4f9fb 0%, #eef5f8 50%, #f7fafc 100%);
+  background-attachment: fixed;
   -webkit-font-smoothing: antialiased;
   overflow-x: hidden;
 }
@@ -2150,4 +2155,76 @@ body.has-header-banner .hero-inner { min-height: calc(100vh - (128px + clamp(64p
   .bars { gap: 10px; height: 176px; }
   .bar-value { font-size: 10px; }
   .bar-year { font-size: 10px; }
+}
+/* =========================================
+   PAGE BACKGROUND THEMES (admin-selectable)
+   ========================================= */
+body.theme-digital-grid {
+  background-color: #f4f9fb;
+  background-image:
+    radial-gradient(ellipse 60% 45% at 85% 15%, rgba(43, 196, 173, 0.10), transparent 70%),
+    radial-gradient(ellipse 45% 35% at 10% 75%, rgba(47, 111, 214, 0.08), transparent 70%),
+    linear-gradient(rgba(21, 147, 126, 0.035) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(21, 147, 126, 0.035) 1px, transparent 1px),
+    linear-gradient(180deg, #f4f9fb 0%, #eef5f8 50%, #f7fafc 100%);
+  background-size: auto, auto, 36px 36px, 36px 36px, auto;
+  background-attachment: fixed;
+}
+body.theme-clean {
+  background-color: #fbfcfd;
+  background-image: linear-gradient(180deg, #fbfcfd 0%, #f6f8fa 100%);
+  background-attachment: fixed;
+}
+body.theme-soft-blue {
+  background-color: #f3f7fc;
+  background-image:
+    radial-gradient(ellipse 55% 40% at 80% 10%, rgba(47, 111, 214, 0.10), transparent 70%),
+    radial-gradient(ellipse 45% 35% at 15% 80%, rgba(21, 147, 126, 0.07), transparent 70%),
+    linear-gradient(180deg, #f3f7fc 0%, #edf3f9 100%);
+  background-attachment: fixed;
+}
+body.theme-mesh-teal {
+  background-color: #f2f9f8;
+  background-image:
+    radial-gradient(ellipse 50% 45% at 15% 20%, rgba(43, 196, 173, 0.16), transparent 70%),
+    radial-gradient(ellipse 45% 40% at 85% 25%, rgba(47, 111, 214, 0.10), transparent 70%),
+    radial-gradient(ellipse 50% 45% at 60% 85%, rgba(43, 196, 173, 0.10), transparent 70%),
+    linear-gradient(180deg, #f2faf9 0%, #eef6f5 100%);
+  background-attachment: fixed;
+}
+body.theme-warm-sand {
+  background-color: #faf8f4;
+  background-image:
+    radial-gradient(ellipse 55% 40% at 80% 15%, rgba(230, 162, 60, 0.10), transparent 70%),
+    radial-gradient(ellipse 45% 35% at 10% 75%, rgba(21, 147, 126, 0.06), transparent 70%),
+    linear-gradient(180deg, #fbf9f5 0%, #f5f2ec 100%);
+  background-attachment: fixed;
+}
+body.theme-custom-image {
+  background-color: #f4f7f9;
+  background-image:
+    linear-gradient(180deg, rgba(246, 250, 252, 0.84) 0%, rgba(243, 248, 250, 0.88) 100%),
+    var(--page-bg-image, none);
+  background-size: auto, cover;
+  background-position: center, center;
+  background-attachment: fixed;
+}
+
+/* Make sections blend with themed page backgrounds */
+body[class*="theme-"] .section-about,
+body[class*="theme-"] .section-program,
+body[class*="theme-"] .quote-band { background: rgba(255,255,255,0.62); }
+body[class*="theme-"] .section-fokus,
+body[class*="theme-"] .section-kontak,
+body[class*="theme-"] .section-berita-umum { background: rgba(245, 249, 251, 0.52); }
+body[class*="theme-"] .section-kedai { background: transparent; }
+body.theme-clean .section-about,
+body.theme-clean .section-program,
+body.theme-clean .quote-band { background: #ffffff; }
+body.theme-clean .section-fokus,
+body.theme-clean .section-kontak,
+body.theme-clean .section-berita-umum { background: #f7f9fb; }
+
+@media (max-width: 720px) {
+  body[class*="theme-"] { background-attachment: scroll; }
 }

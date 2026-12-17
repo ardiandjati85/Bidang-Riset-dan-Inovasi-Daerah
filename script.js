@@ -190,6 +190,21 @@
     setText('heroCatatan', hero.catatanMengambang || '');
     setText('heroScrollText', hero.scrollText || 'Gulir');
 
+    // Tampilan (background halaman)
+    const tampilan = data.tampilan || {};
+    const allowedThemes = ['digital-grid', 'clean', 'soft-blue', 'mesh-teal', 'warm-sand', 'custom-image'];
+    const theme = allowedThemes.includes(tampilan.backgroundStyle) ? tampilan.backgroundStyle : 'digital-grid';
+    document.body.classList.remove('theme-digital-grid', 'theme-clean', 'theme-soft-blue', 'theme-mesh-teal', 'theme-warm-sand', 'theme-custom-image');
+    document.body.classList.add('theme-' + theme);
+    const bgImg = safeUrl(tampilan.backgroundImage);
+    if (theme === 'custom-image' && bgImg) {
+      document.body.style.setProperty('--page-bg-image', `url("${bgImg}")`);
+      document.body.classList.add('has-custom-page-bg');
+    } else {
+      document.body.style.removeProperty('--page-bg-image');
+      document.body.classList.remove('has-custom-page-bg');
+    }
+
     // Berita Umum
     const beritaUmum = data.beritaUmum || {};
     setText('beritaUmumEyebrow', beritaUmum.eyebrow || 'Informasi Terkini');
