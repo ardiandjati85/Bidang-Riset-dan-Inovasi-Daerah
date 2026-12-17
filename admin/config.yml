@@ -119,6 +119,7 @@ collections:
                   - { label: "Tahun / Label", name: "tahun", widget: "string" }
                   - { label: "Tinggi Bar (mis. 86%)", name: "tinggi", widget: "string" }
                   - { label: "Nilai (angka yang tampil)", name: "nilai", widget: "string" }
+                  - { label: "Status (di atas batang)", name: "status", widget: "select", options: ["Inovatif", "Tidak Inovatif"], required: false }
                   - { label: "Aktif (highlight)", name: "aktif", widget: "boolean", required: false, default: false }
               - label: "Poin Kartu Visual"
                 name: "kartuPoin"
