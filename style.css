@@ -698,11 +698,21 @@ body.has-header-banner .hero-inner { min-height: calc(100vh - (128px + clamp(64p
 }
 
 /* original year label style replaced by .bar-year (year below chart) */
-.bar span {
+.bar > span {
   position: absolute;
   left: 50%;
   transform: translateX(-50%);
   white-space: nowrap;
+}
+.bar .bar-meta span,
+.bar .bar-meta .bar-status,
+.bar .bar-meta .bar-value {
+  position: static;
+  left: auto;
+  right: auto;
+  top: auto;
+  bottom: auto;
+  transform: none;
 }
 
 .bar-active {
@@ -1636,9 +1646,9 @@ body.has-header-banner .hero-inner { min-height: calc(100vh - (128px + clamp(64p
   display: flex;
   align-items: flex-end;
   justify-content: space-between;
-  gap: 14px;
-  height: 236px;
-  padding-top: 72px;
+  gap: 12px;
+  height: 260px;
+  padding-top: 8px;
   padding-bottom: 0;
 }
 .bar-wrap {
@@ -1650,17 +1660,20 @@ body.has-header-banner .hero-inner { min-height: calc(100vh - (128px + clamp(64p
 }
 .bar-col {
   width: 100%;
+  min-width: 0;
   height: 100%;
   display: flex;
   flex-direction: column;
   align-items: center;
   justify-content: flex-end;
+  gap: 6px;
 }
 .bar-area {
   width: 100%;
-  height: 140px;
+  height: 136px;
   display: flex;
   align-items: flex-end;
+  flex: 0 0 136px;
 }
 .bar {
   width: 100%;
@@ -1676,29 +1689,29 @@ body.has-header-banner .hero-inner { min-height: calc(100vh - (128px + clamp(64p
   box-shadow: 0 6px 16px rgba(26, 143, 122, 0.25);
 }
 .bar-meta {
-  position: absolute;
-  bottom: calc(100% + 10px);
-  left: 50%;
-  transform: translateX(-50%);
+  position: static;
   display: flex;
   flex-direction: column;
   align-items: center;
-  gap: 5px;
-  pointer-events: none;
-  width: max-content;
-  max-width: 96px;
+  justify-content: flex-end;
+  gap: 4px;
+  min-height: 52px;
+  width: 100%;
+  max-width: 100%;
   text-align: center;
-  z-index: 2;
+  pointer-events: none;
 }
 .bar-status {
-  display: block;
-  padding: 3px 7px;
-  font-size: 9px;
+  display: inline-block;
+  padding: 3px 6px;
+  font-size: 8px;
   font-weight: 800;
-  line-height: 1.1;
+  line-height: 1.15;
   letter-spacing: 0.01em;
-  border-radius: 999px;
-  white-space: nowrap;
+  border-radius: 8px;
+  white-space: normal;
+  overflow-wrap: anywhere;
+  max-width: 74px;
   border: 1px solid transparent;
   box-shadow: 0 2px 6px rgba(20,35,59,0.06);
 }
@@ -1719,10 +1732,11 @@ body.has-header-banner .hero-inner { min-height: calc(100vh - (128px + clamp(64p
   color: #1a6f60;
   line-height: 1;
   white-space: nowrap;
+  margin-top: 1px;
 }
 .bar-year {
   display: block;
-  margin-top: 10px;
+  margin-top: 2px;
   font-size: 11px;
   font-weight: 600;
   color: var(--ink-soft);
@@ -2221,11 +2235,12 @@ body.has-header-banner .hero-inner { min-height: calc(100vh - (128px + clamp(64p
   .personil-grid { grid-template-columns: 1fr; }
   .berita-grid { grid-template-columns: 1fr; }
   .lomba-form-wrap { padding: 20px; }
-  .bars { gap: 10px; height: 218px; padding-top: 72px; }
-  .bar-meta { bottom: calc(100% + 6px); gap: 4px; max-width: 78px; }
-  .bar-status { font-size: 8px; padding: 2px 5px; }
+  .bars { gap: 8px; height: 248px; padding-top: 8px; }
+  .bar-meta { min-height: 56px; gap: 3px; }
+  .bar-status { font-size: 7px; padding: 2px 4px; max-width: 62px; border-radius: 7px; }
   .bar-value { font-size: 10px; }
   .bar-year { font-size: 10px; }
+  .bar-area { height: 126px; flex-basis: 126px; }
 }
 /* =========================================
    PAGE BACKGROUND THEMES (admin-selectable)

@@ -169,13 +169,12 @@
       return `
         <div class="bar-wrap">
           <div class="bar-col">
+            <div class="bar-meta">
+              ${statusHTML}
+              <span class="bar-value">${nilai}</span>
+            </div>
             <div class="bar-area">
-              <div class="bar${active}" style="--h:${h}">
-                <div class="bar-meta">
-                  ${statusHTML}
-                  <span class="bar-value">${nilai}</span>
-                </div>
-              </div>
+              <div class="bar${active}" style="--h:${h}"></div>
             </div>
             <span class="bar-year">${tahun}</span>
           </div>
