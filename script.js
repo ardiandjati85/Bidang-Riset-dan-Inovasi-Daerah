@@ -260,12 +260,21 @@
       const avatar = foto
         ? `<img class="personil-photo" src="${esc(foto)}" alt="${esc(p.nama || 'Foto personil')}" loading="lazy">`
         : `<div class="personil-photo personil-photo-fallback" aria-hidden="true"><svg width="34" height="34" viewBox="0 0 24 24" fill="none"><path d="M20 21a8 8 0 10-16 0" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><circle cx="12" cy="8" r="4" stroke="currentColor" stroke-width="1.6"/></svg></div>`;
+      const pendidikan = (p.pendidikan || '').toString().trim();
+      const email = (p.email || '').toString().trim();
+      const alamat = (p.alamat || '').toString().trim();
+      const detailRows = [
+        pendidikan ? `<div class="personil-detail-row"><span class="personil-detail-label">Pendidikan Terakhir</span><span class="personil-detail-value">${esc(pendidikan)}</span></div>` : '',
+        email ? `<div class="personil-detail-row"><span class="personil-detail-label">Email</span><span class="personil-detail-value"><a href="mailto:${esc(email)}">${esc(email)}</a></span></div>` : '',
+        alamat ? `<div class="personil-detail-row"><span class="personil-detail-label">Alamat</span><span class="personil-detail-value">${nl2br(alamat)}</span></div>` : ''
+      ].filter(Boolean).join('');
       return `
         <article class="personil-card">
           <div class="personil-photo-wrap">${avatar}</div>
           <div class="personil-body">
             <p class="personil-name">${esc(p.nama || '')}</p>
             <p class="personil-role">${esc(p.jabatan || '')}</p>
+            ${detailRows ? `<div class="personil-details">${detailRows}</div>` : ''}
             <p class="personil-contact"><span class="personil-contact-label">Kontak:</span> ${esc(p.kontak || '-')}</p>
           </div>
         </article>`;

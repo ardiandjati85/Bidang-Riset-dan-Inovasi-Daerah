@@ -2007,6 +2007,34 @@ body.has-header-banner .hero-inner { min-height: calc(100vh - (128px + clamp(64p
   margin: 0 0 10px;
   line-height: 1.5;
 }
+.personil-details {
+  display: grid;
+  gap: 7px;
+  margin: 0 0 12px;
+  padding: 11px 12px;
+  background: #f6faf9;
+  border: 1px solid #e4efec;
+  border-radius: 10px;
+}
+.personil-detail-row {
+  display: grid;
+  gap: 1px;
+}
+.personil-detail-label {
+  font-size: 10px;
+  font-weight: 800;
+  color: #6b8793;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+}
+.personil-detail-value {
+  font-size: 12px;
+  color: var(--ink-soft);
+  line-height: 1.55;
+  word-break: break-word;
+}
+.personil-detail-value a { color: var(--teal); text-decoration: none; }
+.personil-detail-value a:hover { text-decoration: underline; }
 .personil-contact {
   font-size: 12px;
   color: var(--ink-muted);
