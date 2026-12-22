@@ -39,8 +39,8 @@ collections:
               - { label: "Nama Bidang (bawah)", name: "nama", widget: "string" }
               - { label: "Logo (path/URL)", name: "logo", widget: "image" }
               - { label: "Teks Alt Logo", name: "logoAlt", widget: "string" }
-              - { label: "Gambar Header (banner atas, opsional)", name: "headerImage", widget: "image", required: false }
-              - { label: "Teks Alt Gambar Header", name: "headerImageAlt", widget: "string", required: false }
+              - { label: "Gambar Banner Header (background area nama instansi/logo/menu)", name: "headerImage", widget: "image", required: false }
+              - { label: "Teks Alt Gambar Banner Header", name: "headerImageAlt", widget: "string", required: false }
 
           - label: "Tampilan"
             name: "tampilan"
