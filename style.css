@@ -243,6 +243,7 @@ input, textarea {
   border-bottom: 1px solid rgba(180, 214, 224, 0.45);
   box-shadow: 0 1px 0 rgba(43, 196, 173, 0.08);
   transition: box-shadow var(--transition), background var(--transition);
+  overflow: hidden;
 }
 
 .navbar.scrolled {
@@ -250,20 +251,19 @@ input, textarea {
   background: rgba(250, 253, 254, 0.96);
 }
 
-/* Header banner (opsional, diatur dari admin) */
-.header-banner {
-  border-bottom: 1px solid rgba(180, 214, 224, 0.35);
-  background: #eaf3f6;
-  line-height: 0;
-  overflow: hidden;
+/* Header banner sebagai background area navbar (nama instansi/logo/menu) */
+.navbar.has-header-banner {
+  background-image:
+    linear-gradient(90deg, rgba(246, 251, 252, 0.90) 0%, rgba(246, 251, 252, 0.74) 36%, rgba(246, 251, 252, 0.58) 100%),
+    var(--nav-bg-image);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
 }
-.header-banner[hidden] { display: none !important; }
-.header-banner-img {
-  width: 100%;
-  height: clamp(64px, 7vw, 140px);
-  object-fit: cover;
-  object-position: center center;
-  display: block;
+.navbar.has-header-banner.scrolled {
+  background-image:
+    linear-gradient(90deg, rgba(250, 253, 254, 0.94) 0%, rgba(250, 253, 254, 0.82) 38%, rgba(250, 253, 254, 0.68) 100%),
+    var(--nav-bg-image);
 }
 
 .nav-inner {
@@ -419,8 +419,7 @@ input, textarea {
     linear-gradient(180deg, #f3f9fb 0%, #eef5f8 55%, #f7fafc 100%);
   overflow: hidden;
 }
-body.has-header-banner .hero { padding-top: calc(128px + clamp(64px, 7vw, 140px)); }
-body.has-header-banner .hero-inner { min-height: calc(100vh - (128px + clamp(64px, 7vw, 140px))); }
+/* (banner kini jadi background navbar; tinggi hero tetap normal) */
 
 .hero-bg {
   position: absolute;
@@ -1493,14 +1492,8 @@ body.has-header-banner .hero-inner { min-height: calc(100vh - (128px + clamp(64p
     padding-top: 112px;
     padding-bottom: 28px;
   }
-  body.has-header-banner .hero {
-    padding-top: calc(112px + clamp(56px, 13vw, 96px));
-  }
-  body.has-header-banner .hero-inner {
+  .hero-inner {
     min-height: auto;
-  }
-  .header-banner-img {
-    height: clamp(56px, 13vw, 96px);
   }
 
   .hero-title {

@@ -100,21 +100,19 @@
       if (brand.logo) brandLogo.setAttribute('src', brand.logo);
       if (brand.logoAlt) brandLogo.setAttribute('alt', brand.logoAlt);
     }
-    const headerBannerWrap = $('headerBannerWrap');
-    const headerBanner = $('headerBanner');
-    if (headerBannerWrap && headerBanner) {
-      const banner = safeUrl(brand.headerImage);
+    const navbar = $('navbar');
+    const banner = safeUrl(brand.headerImage);
+    if (navbar) {
       if (banner) {
-        headerBanner.onerror = () => { headerBannerWrap.hidden = true; document.body.classList.remove('has-header-banner'); };
-        headerBanner.src = banner;
-        headerBanner.alt = brand.headerImageAlt || brand.nama || 'Gambar header';
-        headerBannerWrap.hidden = false;
+        navbar.style.setProperty('--nav-bg-image', `url("${banner}")`);
+        navbar.classList.add('has-header-banner');
         document.body.classList.add('has-header-banner');
+        navbar.setAttribute('aria-label', brand.headerImageAlt || brand.nama || 'Header situs');
       } else {
-        headerBanner.onerror = null;
-        headerBanner.removeAttribute('src');
-        headerBannerWrap.hidden = true;
+        navbar.style.removeProperty('--nav-bg-image');
+        navbar.classList.remove('has-header-banner');
         document.body.classList.remove('has-header-banner');
+        navbar.removeAttribute('aria-label');
       }
     }
 
